@@ -1,1 +1,1 @@
-{"model": "Xenova/multilingual-e5-small", "dims": 384, "count": 31098, "query_prefix": "query: ", "text": "WEB", "v": 1797112941}
+{"model": "Xenova/multilingual-e5-small", "dims": 384, "count": 31098, "query_prefix": "query: ", "text": "WEB, each verse with its neighbours", "v": 1797113808, "hybrid": true}
