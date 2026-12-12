@@ -3636,7 +3636,7 @@
    }
   },
   {
-   "name": "J. C. Ryle: Commentaries",
+   "name": "J. C. Ryle: Expository Thoughts on the Gospels",
    "short": "Ryle",
    "author": "J. C. Ryle",
    "kind": "verse",
@@ -3674,7 +3674,7 @@
     "Expository Thoughts on Mark": "https://archive.org/details/expositorythough00ryleiala",
     "Expository Thoughts on Matthew": "https://archive.org/details/expositorythough0000ryle"
    },
-   "version": 3,
+   "version": 4,
    "volumes": {
     "Expository Thoughts on John, Vol. 1": "b3202",
     "Expository Thoughts on John, Vol. 2": "b3203",
