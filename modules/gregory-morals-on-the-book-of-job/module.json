@@ -1,0 +1,24 @@
+{
+ "name": "Morals on the Book of Job",
+ "short": "Gregory",
+ "author": "Gregory the Great",
+ "kind": "verse",
+ "era": "Church Fathers & Medieval",
+ "year": 1844,
+ "titles": [
+  "Morals on the Book of Job, Volume 1",
+  "Morals on the Book of Job, Volume 2",
+  "Morals on the Book of Job, Volume 3"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.93,
+ "abbr": "gregory-morals-on-the-book-of-job",
+ "books": [
+  18
+ ],
+ "gz": true,
+ "size": 915879,
+ "path": "modules/gregory-morals-on-the-book-of-job",
+ "type": "commentary"
+}

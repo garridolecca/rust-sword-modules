@@ -1,0 +1,22 @@
+{
+ "name": "The Epistles to Timothy and Titus",
+ "short": "Humphreys",
+ "author": "A. E. Humphreys",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1895,
+ "titles": [
+  "The Epistles to Timothy and Titus"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.33,
+ "abbr": "humphreys-the-epistles-to-timothy-and-titus",
+ "books": [
+  56
+ ],
+ "gz": true,
+ "size": 270861,
+ "path": "modules/humphreys-the-epistles-to-timothy-and-titus",
+ "type": "commentary"
+}

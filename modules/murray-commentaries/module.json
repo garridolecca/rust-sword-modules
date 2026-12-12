@@ -1,0 +1,25 @@
+{
+ "name": "Andrew Murray: Commentaries",
+ "short": "Murray",
+ "author": "Andrew Murray",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1894,
+ "titles": [
+  "Have Mercy upon Me: The Prayer of the Penitent in the Fifty-First Psalm Explained and Applied",
+  "Let Us Draw Nigh!: The Way to a Life Abiding Continually in the Secret of God’s Presence: Meditations on Hebrews 10:19–25",
+  "The Holiest of All: An Exposition of the Epistle to the Hebrews"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.95,
+ "abbr": "murray-commentaries",
+ "books": [
+  19,
+  58
+ ],
+ "gz": true,
+ "size": 364142,
+ "path": "modules/murray-commentaries",
+ "type": "commentary"
+}

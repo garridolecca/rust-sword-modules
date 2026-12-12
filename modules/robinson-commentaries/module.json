@@ -1,0 +1,24 @@
+{
+ "name": "Theodore H. Robinson: Commentaries",
+ "short": "Robinson",
+ "author": "Theodore H. Robinson",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1933,
+ "titles": [
+  "The Epistle to the Hebrews",
+  "The Gospel of Matthew"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.93,
+ "abbr": "robinson-commentaries",
+ "books": [
+  40,
+  58
+ ],
+ "gz": true,
+ "size": 322956,
+ "path": "modules/robinson-commentaries",
+ "type": "commentary"
+}

@@ -1,0 +1,24 @@
+{
+ "name": "G. A. Cooke: Commentaries",
+ "short": "Cooke",
+ "author": "G. A. Cooke",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1913,
+ "titles": [
+  "The Book of Judges",
+  "The Book of Ruth"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.41,
+ "abbr": "cooke-commentaries",
+ "books": [
+  7,
+  8
+ ],
+ "gz": true,
+ "size": 200318,
+ "path": "modules/cooke-commentaries",
+ "type": "commentary"
+}

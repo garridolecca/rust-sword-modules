@@ -1,0 +1,28 @@
+{
+ "name": "Charles Bridges: Works (by passage)",
+ "short": "Bridges",
+ "author": "Charles Bridges",
+ "kind": "refs",
+ "era": "Puritans",
+ "year": 1831,
+ "titles": [
+  "The Christian Ministry, with an Inquiry into the Causes of Its Inefficiency, Vols. I & II"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "abbr": "bridges-works",
+ "books": [
+  14,
+  19,
+  23,
+  46,
+  47,
+  49,
+  54,
+  55
+ ],
+ "gz": true,
+ "size": 7477,
+ "path": "modules/bridges-works",
+ "type": "commentary"
+}

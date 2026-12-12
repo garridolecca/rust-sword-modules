@@ -1,0 +1,23 @@
+{
+ "name": "Augustine of Hippo: Commentaries",
+ "short": "Augustine",
+ "author": "Augustine of Hippo",
+ "kind": "verse",
+ "era": "Church Fathers & Medieval",
+ "year": 1847,
+ "titles": [
+  "Expositions on the Book of Psalms, Vols. I–VI: Psalms 1–150",
+  "Homilies on the Gospel according to St. John, and His First Epistle, Vols. 1 & 2: Hom. 1–124, S. John 1–21 and Hom. 1–10, 1 S. John"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 1.0,
+ "abbr": "augustine-commentaries",
+ "books": [
+  19
+ ],
+ "gz": true,
+ "size": 2314907,
+ "path": "modules/augustine-commentaries",
+ "type": "commentary"
+}

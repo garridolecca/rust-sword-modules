@@ -1,0 +1,24 @@
+{
+ "name": "Thomas Kelly Cheyne: Commentaries",
+ "short": "Cheyne",
+ "author": "Thomas Kelly Cheyne",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1882,
+ "titles": [
+  "Hosea",
+  "Micah"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.91,
+ "abbr": "cheyne-commentaries",
+ "books": [
+  28,
+  33
+ ],
+ "gz": true,
+ "size": 158624,
+ "path": "modules/cheyne-commentaries",
+ "type": "commentary"
+}

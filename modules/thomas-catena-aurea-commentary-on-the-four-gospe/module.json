@@ -1,0 +1,26 @@
+{
+ "name": "Catena Aurea: Commentary on the Four Gospels, Collected out of the Works of the Fathers",
+ "short": "Thomas",
+ "author": "Thomas Aquinas",
+ "kind": "verse",
+ "era": "Church Fathers & Medieval",
+ "year": 1841,
+ "titles": [
+  "Catena Aurea: Commentary on the Four Gospels, Collected out of the Works of the Fathers, Volume 1: St. Matthew",
+  "Catena Aurea: Commentary on the Four Gospels, Collected out of the Works of the Fathers, Volume 2: St. Mark",
+  "Catena Aurea: Commentary on the Four Gospels, Collected out of the Works of the Fathers, Volume 3: St. Luke",
+  "Catena Aurea: Commentary on the Four Gospels, Collected out of the Works of the Fathers, Volume 4: St. John"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.58,
+ "abbr": "thomas-catena-aurea-commentary-on-the-four-gospe",
+ "books": [
+  40,
+  42
+ ],
+ "gz": true,
+ "size": 1282129,
+ "path": "modules/thomas-catena-aurea-commentary-on-the-four-gospe",
+ "type": "commentary"
+}

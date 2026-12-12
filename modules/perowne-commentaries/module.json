@@ -1,0 +1,29 @@
+{
+ "name": "T. T. Perowne: Commentaries",
+ "short": "Perowne",
+ "author": "T. T. Perowne",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1889,
+ "titles": [
+  "Haggai and Zechariah",
+  "Malachi",
+  "Obadiah and Jonah",
+  "The Proverbs"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.86,
+ "abbr": "perowne-commentaries",
+ "books": [
+  20,
+  31,
+  37,
+  38,
+  39
+ ],
+ "gz": true,
+ "size": 371182,
+ "path": "modules/perowne-commentaries",
+ "type": "commentary"
+}

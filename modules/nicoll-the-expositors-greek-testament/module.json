@@ -1,0 +1,35 @@
+{
+ "name": "The Expositor’s Greek Testament",
+ "short": "Nicoll",
+ "author": "W. Robertson Nicoll",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1897,
+ "titles": [
+  "The Expositor’s Greek Testament, Volume I (Matthew–John): Commentary",
+  "The Expositor’s Greek Testament, Volume II (Acts–1 Corinthians): Commentary",
+  "The Expositor’s Greek Testament, Volume III (2 Corinthians–Colossians): Commentary",
+  "The Expositor’s Greek Testament, Volume IV (1 Thessalonians–James): Commentary",
+  "The Expositor’s Greek Testament, Volume V (1 Peter–Revelation): Commentary"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.59,
+ "abbr": "nicoll-the-expositors-greek-testament",
+ "books": [
+  40,
+  43,
+  44,
+  46,
+  47,
+  51,
+  52,
+  59,
+  60,
+  66
+ ],
+ "gz": true,
+ "size": 4513438,
+ "path": "modules/nicoll-the-expositors-greek-testament",
+ "type": "commentary"
+}

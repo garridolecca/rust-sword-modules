@@ -1,0 +1,22 @@
+{
+ "name": "The Epistle to the Galatians",
+ "short": "Perowne",
+ "author": "E. H. Perowne",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1896,
+ "titles": [
+  "The Epistle to the Galatians"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.83,
+ "abbr": "perowne-the-epistle-to-the-galatians",
+ "books": [
+  48
+ ],
+ "gz": true,
+ "size": 95270,
+ "path": "modules/perowne-the-epistle-to-the-galatians",
+ "type": "commentary"
+}

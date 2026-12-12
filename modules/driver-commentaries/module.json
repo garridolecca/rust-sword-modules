@@ -1,0 +1,26 @@
+{
+ "name": "Samuel Rolles Driver: Commentaries",
+ "short": "Driver",
+ "author": "Samuel Rolles Driver",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1898,
+ "titles": [
+  "The Book of Daniel",
+  "The Book of Exodus",
+  "The Books of Joel and Amos"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.84,
+ "abbr": "driver-commentaries",
+ "books": [
+  2,
+  27,
+  30
+ ],
+ "gz": true,
+ "size": 920415,
+ "path": "modules/driver-commentaries",
+ "type": "commentary"
+}

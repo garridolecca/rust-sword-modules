@@ -1,0 +1,22 @@
+{
+ "name": "The Gospel of Mark",
+ "short": "Branscomb",
+ "author": "B. Harvie Branscomb",
+ "kind": "verse",
+ "era": "Other",
+ "year": null,
+ "titles": [
+  "The Gospel of Mark"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.7,
+ "abbr": "branscomb-the-gospel-of-mark",
+ "books": [
+  41
+ ],
+ "gz": true,
+ "size": 233783,
+ "path": "modules/branscomb-the-gospel-of-mark",
+ "type": "commentary"
+}

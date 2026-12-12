@@ -1,0 +1,23 @@
+{
+ "name": "John Skinner: Commentaries",
+ "short": "Skinner",
+ "author": "John Skinner",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1897,
+ "titles": [
+  "The Book of the Prophet Isaiah, Chapters I.–XXXIX.",
+  "The Book of the Prophet Isaiah, Chapters XL.–LXVI."
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.96,
+ "abbr": "skinner-commentaries",
+ "books": [
+  23
+ ],
+ "gz": true,
+ "size": 312650,
+ "path": "modules/skinner-commentaries",
+ "type": "commentary"
+}

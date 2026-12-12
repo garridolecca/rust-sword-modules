@@ -1,0 +1,22 @@
+{
+ "name": "Commentary on the Book of James (The Complete Works of Thomas Manton, vol. 4)",
+ "short": "Manton",
+ "author": "Thomas Manton",
+ "kind": "verse",
+ "era": "Puritans",
+ "year": 1871,
+ "titles": [
+  "Commentary on the Book of James (The Complete Works of Thomas Manton, vol. 4)"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.97,
+ "abbr": "manton-commentary-on-the-book-of-james-the-compl",
+ "books": [
+  59
+ ],
+ "gz": true,
+ "size": 604802,
+ "path": "modules/manton-commentary-on-the-book-of-james-the-compl",
+ "type": "commentary"
+}

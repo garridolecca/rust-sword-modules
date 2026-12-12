@@ -1,0 +1,27 @@
+{
+ "name": "The Minor Prophets",
+ "short": "Pusey",
+ "author": "E. B. Pusey",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1885,
+ "titles": [
+  "The Minor Prophets, Volume 1",
+  "The Minor Prophets, Volume 2"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.96,
+ "abbr": "pusey-the-minor-prophets",
+ "books": [
+  28,
+  29,
+  30,
+  31,
+  39
+ ],
+ "gz": true,
+ "size": 1758126,
+ "path": "modules/pusey-the-minor-prophets",
+ "type": "commentary"
+}

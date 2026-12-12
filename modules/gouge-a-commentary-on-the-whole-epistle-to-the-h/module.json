@@ -1,0 +1,23 @@
+{
+ "name": "A Commentary on the Whole Epistle to the Hebrews",
+ "short": "Gouge",
+ "author": "William Gouge",
+ "kind": "verse",
+ "era": "Puritans",
+ "year": 1866,
+ "titles": [
+  "A Commentary on the Whole Epistle to the Hebrews, Vol. 1",
+  "A Commentary on the Whole Epistle to the Hebrews, Vol. 2"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.96,
+ "abbr": "gouge-a-commentary-on-the-whole-epistle-to-the-h",
+ "books": [
+  58
+ ],
+ "gz": true,
+ "size": 1390411,
+ "path": "modules/gouge-a-commentary-on-the-whole-epistle-to-the-h",
+ "type": "commentary"
+}

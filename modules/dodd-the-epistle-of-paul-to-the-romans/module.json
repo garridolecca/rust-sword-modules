@@ -1,0 +1,22 @@
+{
+ "name": "The Epistle of Paul to the Romans",
+ "short": "Dodd",
+ "author": "C. H. Dodd",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1932,
+ "titles": [
+  "The Epistle of Paul to the Romans"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.44,
+ "abbr": "dodd-the-epistle-of-paul-to-the-romans",
+ "books": [
+  45
+ ],
+ "gz": true,
+ "size": 184217,
+ "path": "modules/dodd-the-epistle-of-paul-to-the-romans",
+ "type": "commentary"
+}

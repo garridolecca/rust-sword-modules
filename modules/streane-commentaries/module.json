@@ -1,0 +1,25 @@
+{
+ "name": "A. W. Streane: Commentaries",
+ "short": "Streane",
+ "author": "A. W. Streane",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1907,
+ "titles": [
+  "The Book of Esther",
+  "The Book of the Prophet Jeremiah together with the Lamentations"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.71,
+ "abbr": "streane-commentaries",
+ "books": [
+  17,
+  24,
+  25
+ ],
+ "gz": true,
+ "size": 353431,
+ "path": "modules/streane-commentaries",
+ "type": "commentary"
+}

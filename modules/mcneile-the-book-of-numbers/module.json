@@ -1,0 +1,22 @@
+{
+ "name": "The Book of Numbers",
+ "short": "McNeile",
+ "author": "A. H. McNeile",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1911,
+ "titles": [
+  "The Book of Numbers"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.98,
+ "abbr": "mcneile-the-book-of-numbers",
+ "books": [
+  4
+ ],
+ "gz": true,
+ "size": 134475,
+ "path": "modules/mcneile-the-book-of-numbers",
+ "type": "commentary"
+}

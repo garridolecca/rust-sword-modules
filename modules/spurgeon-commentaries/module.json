@@ -1,0 +1,32 @@
+{
+ "name": "Charles H. Spurgeon: Commentaries",
+ "short": "Spurgeon",
+ "author": "Charles H. Spurgeon",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1869,
+ "titles": [
+  "Pictures from Pilgrim’s Progress: A Commentary on Portions of John Bunyan’s Immortal Allegory",
+  "The Gospel of the Kingdom: A Commentary on the Book of Matthew",
+  "The Salt Cellars, Volume 1: Being a Collection of Proverbs, Together with Homily Notes Thereon",
+  "The Salt Cellars, Volume 2: Being a Collection of Proverbs, Together with Homily Notes Thereon",
+  "The Treasury of David, Volume 1: Psalms 1–26",
+  "The Treasury of David, Volume 2: Psalms 27–57",
+  "The Treasury of David, Volume 3: Psalms 58–87",
+  "The Treasury of David, Volume 4: Psalms 88–110",
+  "The Treasury of David, Volume 5: Psalms 111–119",
+  "The Treasury of David, Volume 6: Psalms 120–150"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.83,
+ "abbr": "spurgeon-commentaries",
+ "books": [
+  19,
+  40
+ ],
+ "gz": true,
+ "size": 3301207,
+ "path": "modules/spurgeon-commentaries",
+ "type": "commentary"
+}

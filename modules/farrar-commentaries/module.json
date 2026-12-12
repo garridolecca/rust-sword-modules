@@ -1,0 +1,24 @@
+{
+ "name": "Frederic William Farrar: Commentaries",
+ "short": "Farrar",
+ "author": "Frederic William Farrar",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1891,
+ "titles": [
+  "The Epistle of Paul the Apostle to the Hebrews",
+  "The Gospel according to St Luke"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.69,
+ "abbr": "farrar-commentaries",
+ "books": [
+  42,
+  58
+ ],
+ "gz": true,
+ "size": 881686,
+ "path": "modules/farrar-commentaries",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "The Book of Psalms",
+ "short": "Kirkpatrick",
+ "author": "A. F. Kirkpatrick",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1906,
+ "titles": [
+  "The Book of Psalms"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.99,
+ "abbr": "kirkpatrick-the-book-of-psalms",
+ "books": [
+  19
+ ],
+ "gz": true,
+ "size": 874356,
+ "path": "modules/kirkpatrick-the-book-of-psalms",
+ "type": "commentary"
+}

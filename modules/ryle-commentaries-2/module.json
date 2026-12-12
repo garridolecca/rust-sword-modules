@@ -1,0 +1,31 @@
+{
+ "name": "J. C. Ryle: Commentaries",
+ "short": "Ryle",
+ "author": "J. C. Ryle",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1859,
+ "titles": [
+  "Expository Thoughts on John, Vol. 1",
+  "Expository Thoughts on John, Vol. 2",
+  "Expository Thoughts on John, Vol. 3",
+  "Expository Thoughts on Luke, Vol. 1",
+  "Expository Thoughts on Luke, Vol. 2",
+  "Expository Thoughts on Mark",
+  "Expository Thoughts on Matthew"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.98,
+ "abbr": "ryle-commentaries-2",
+ "books": [
+  40,
+  41,
+  42,
+  43
+ ],
+ "gz": true,
+ "size": 1389846,
+ "path": "modules/ryle-commentaries-2",
+ "type": "commentary"
+}

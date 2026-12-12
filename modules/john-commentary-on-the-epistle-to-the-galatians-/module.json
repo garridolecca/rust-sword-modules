@@ -1,0 +1,22 @@
+{
+ "name": "Commentary on the Epistle to the Galatians, and Homilies on the Epistle to the Ephesians",
+ "short": "John",
+ "author": "John Chrysostom",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1840,
+ "titles": [
+  "Commentary on the Epistle to the Galatians, and Homilies on the Epistle to the Ephesians"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.99,
+ "abbr": "john-commentary-on-the-epistle-to-the-galatians-",
+ "books": [
+  48
+ ],
+ "gz": true,
+ "size": 307623,
+ "path": "modules/john-commentary-on-the-epistle-to-the-galatians-",
+ "type": "commentary"
+}

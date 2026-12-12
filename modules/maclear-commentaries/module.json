@@ -1,0 +1,24 @@
+{
+ "name": "G. F. Maclear: Commentaries",
+ "short": "Maclear",
+ "author": "G. F. Maclear",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1893,
+ "titles": [
+  "The Book of Joshua",
+  "The Gospel according to St Mark"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.18,
+ "abbr": "maclear-commentaries",
+ "books": [
+  6,
+  41
+ ],
+ "gz": true,
+ "size": 381223,
+ "path": "modules/maclear-commentaries",
+ "type": "commentary"
+}

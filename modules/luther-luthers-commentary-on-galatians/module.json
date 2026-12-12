@@ -1,0 +1,22 @@
+{
+ "name": "Luther’s Commentary on Galatians",
+ "short": "Luther",
+ "author": "Martin Luther",
+ "kind": "verse",
+ "era": "Reformers",
+ "year": 1997,
+ "titles": [
+  "Luther’s Commentary on Galatians"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.95,
+ "abbr": "luther-luthers-commentary-on-galatians",
+ "books": [
+  48
+ ],
+ "gz": true,
+ "size": 461006,
+ "path": "modules/luther-luthers-commentary-on-galatians",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "An Exposition of the First Ten Chapters of Genesis",
+ "short": "Bunyan",
+ "author": "John Bunyan",
+ "kind": "verse",
+ "era": "Puritans",
+ "year": 2006,
+ "titles": [
+  "An Exposition of the First Ten Chapters of Genesis"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.93,
+ "abbr": "bunyan-an-exposition-of-the-first-ten-chapters-o",
+ "books": [
+  1
+ ],
+ "gz": true,
+ "size": 161102,
+ "path": "modules/bunyan-an-exposition-of-the-first-ten-chapters-o",
+ "type": "commentary"
+}

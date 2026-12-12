@@ -1,0 +1,22 @@
+{
+ "name": "James G. Murphy: Commentaries",
+ "short": "Murphy",
+ "author": "James G. Murphy",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1873,
+ "titles": [
+  "Genesis"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.92,
+ "abbr": "murphy-commentaries",
+ "books": [
+  1
+ ],
+ "gz": true,
+ "size": 372865,
+ "path": "modules/murphy-commentaries",
+ "type": "commentary"
+}

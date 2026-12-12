@@ -1,0 +1,23 @@
+{
+ "name": "The Revelation of S. John the Divine",
+ "short": "Simcox",
+ "author": "William Henry Simcox",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1894,
+ "titles": [
+  "The Revelation of S. John the Divine"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.9,
+ "abbr": "simcox-the-revelation-of-s-john-the-divine",
+ "books": [
+  43,
+  66
+ ],
+ "gz": true,
+ "size": 193097,
+ "path": "modules/simcox-the-revelation-of-s-john-the-divine",
+ "type": "commentary"
+}

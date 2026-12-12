@@ -1,0 +1,22 @@
+{
+ "name": "The Epistle of Paul to the Philippians",
+ "short": "Michael",
+ "author": "J. Hugh Michael",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1927,
+ "titles": [
+  "The Epistle of Paul to the Philippians"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.94,
+ "abbr": "michael-the-epistle-of-paul-to-the-philippians",
+ "books": [
+  50
+ ],
+ "gz": true,
+ "size": 172733,
+ "path": "modules/michael-the-epistle-of-paul-to-the-philippians",
+ "type": "commentary"
+}

@@ -1,0 +1,23 @@
+{
+ "name": "Herbert Edward Ryle: Commentaries",
+ "short": "Ryle",
+ "author": "Herbert Edward Ryle",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1901,
+ "titles": [
+  "The Book of Genesis",
+  "The Books of Ezra and Nehemiah"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.25,
+ "abbr": "ryle-commentaries",
+ "books": [
+  16
+ ],
+ "gz": true,
+ "size": 348577,
+ "path": "modules/ryle-commentaries",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Song of Solomon",
+ "short": "Harper",
+ "author": "Andrew Harper",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1902,
+ "titles": [
+  "Song of Solomon"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.71,
+ "abbr": "harper-song-of-solomon",
+ "books": [
+  22
+ ],
+ "gz": true,
+ "size": 93734,
+ "path": "modules/harper-song-of-solomon",
+ "type": "commentary"
+}

@@ -1,0 +1,27 @@
+{
+ "name": "An Exposition of the Epistle to the Hebrews",
+ "short": "Owen",
+ "author": "John Owen",
+ "kind": "verse",
+ "era": "Puritans",
+ "year": 1854,
+ "titles": [
+  "An Exposition of the Epistle to the Hebrews, Volume 1",
+  "An Exposition of the Epistle to the Hebrews, Volume 2",
+  "An Exposition of the Epistle to the Hebrews, Volume 3",
+  "An Exposition of the Epistle to the Hebrews, Volume 4",
+  "An Exposition of the Epistle to the Hebrews, Volume 5",
+  "An Exposition of the Epistle to the Hebrews, Volume 6"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.66,
+ "abbr": "owen-an-exposition-of-the-epistle-to-the-hebrews",
+ "books": [
+  58
+ ],
+ "gz": true,
+ "size": 3285133,
+ "path": "modules/owen-an-exposition-of-the-epistle-to-the-hebrews",
+ "type": "commentary"
+}

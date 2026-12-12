@@ -1,0 +1,27 @@
+{
+ "name": "A. B. Davidson: Commentaries",
+ "short": "Davidson",
+ "author": "A. B. Davidson",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1884,
+ "titles": [
+  "The Book of Job",
+  "The Book of the Prophet Ezekiel",
+  "The Books of Nahum, Habakkuk and Zephaniah"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.73,
+ "abbr": "davidson-commentaries",
+ "books": [
+  18,
+  26,
+  35,
+  36
+ ],
+ "gz": true,
+ "size": 750031,
+ "path": "modules/davidson-commentaries",
+ "type": "commentary"
+}

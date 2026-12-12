@@ -1,0 +1,25 @@
+{
+ "name": "Philip Schaff: Commentaries",
+ "short": "Schaff",
+ "author": "Philip Schaff",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1888,
+ "titles": [
+  "Nicene and Post-Nicene Fathers 1.6: Saint Augustin: Sermon on the Mount, Harmony of the Gospels, Homilies on the Gospels",
+  "Nicene and Post-Nicene Fathers 1.7: St. Augustin: Homilies on the Gospel of John, Homilies on the First Epistle of John, Soliloquies",
+  "Nicene and Post-Nicene Fathers 1.8: Saint Augustin: Expositions on the Book of Psalms"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.46,
+ "abbr": "schaff-commentaries",
+ "books": [
+  19,
+  43
+ ],
+ "gz": true,
+ "size": 2290943,
+ "path": "modules/schaff-commentaries",
+ "type": "commentary"
+}

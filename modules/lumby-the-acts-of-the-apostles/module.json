@@ -1,0 +1,22 @@
+{
+ "name": "The Acts of the Apostles",
+ "short": "Lumby",
+ "author": "J. Rawson Lumby",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1891,
+ "titles": [
+  "The Acts of the Apostles"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.92,
+ "abbr": "lumby-the-acts-of-the-apostles",
+ "books": [
+  44
+ ],
+ "gz": true,
+ "size": 356068,
+ "path": "modules/lumby-the-acts-of-the-apostles",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "The Epistles of Paul to the Colossians, to Philemon and to the Ephesians",
+ "short": "Scott",
+ "author": "E. F. Scott",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1930,
+ "titles": [
+  "The Epistles of Paul to the Colossians, to Philemon and to the Ephesians"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.56,
+ "abbr": "scott-the-epistles-of-paul-to-the-colossians-to-",
+ "books": [
+  49
+ ],
+ "gz": true,
+ "size": 182372,
+ "path": "modules/scott-the-epistles-of-paul-to-the-colossians-to-",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "The Book of Judges",
+ "short": "Lias",
+ "author": "J. J. Lias",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1896,
+ "titles": [
+  "The Book of Judges"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.97,
+ "abbr": "lias-the-book-of-judges",
+ "books": [
+  7
+ ],
+ "gz": true,
+ "size": 166662,
+ "path": "modules/lias-the-book-of-judges",
+ "type": "commentary"
+}

@@ -1,0 +1,23 @@
+{
+ "name": "Alfred A. Plummer: Commentaries",
+ "short": "Plummer",
+ "author": "Alfred A. Plummer",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1896,
+ "titles": [
+  "The Epistles of S. John",
+  "The Gospel according to St John"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.98,
+ "abbr": "plummer-commentaries",
+ "books": [
+  43
+ ],
+ "gz": true,
+ "size": 350961,
+ "path": "modules/plummer-commentaries",
+ "type": "commentary"
+}

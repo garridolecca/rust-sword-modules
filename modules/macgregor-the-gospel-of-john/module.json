@@ -1,0 +1,22 @@
+{
+ "name": "The Gospel of John",
+ "short": "MacGregor",
+ "author": "G. H. C. MacGregor",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1929,
+ "titles": [
+  "The Gospel of John"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.86,
+ "abbr": "macgregor-the-gospel-of-john",
+ "books": [
+  43
+ ],
+ "gz": true,
+ "size": 310663,
+ "path": "modules/macgregor-the-gospel-of-john",
+ "type": "commentary"
+}

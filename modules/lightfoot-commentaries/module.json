@@ -1,0 +1,29 @@
+{
+ "name": "John Lightfoot: Commentaries",
+ "short": "Lightfoot",
+ "author": "John Lightfoot",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 2010,
+ "titles": [
+  "Acts–1 Corinthians",
+  "Luke–John",
+  "Matthew–Mark"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.99,
+ "abbr": "lightfoot-commentaries",
+ "books": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  46
+ ],
+ "gz": true,
+ "size": 1112566,
+ "path": "modules/lightfoot-commentaries",
+ "type": "commentary"
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Cyril of Alexandria: Commentaries",
+ "short": "Cyril",
+ "author": "Cyril of Alexandria",
+ "kind": "verse",
+ "era": "Church Fathers & Medieval",
+ "year": 1859,
+ "titles": [
+  "A Commentary upon the Gospel according to S. Luke",
+  "Commentary on the Gospel according to S. John, Volume 1",
+  "Commentary on the Gospel according to S. John, Volume 2"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.98,
+ "abbr": "cyril-commentaries",
+ "books": [
+  42,
+  43
+ ],
+ "gz": true,
+ "size": 1094698,
+ "path": "modules/cyril-commentaries",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "The Book of Deuteronomy",
+ "short": "Smith",
+ "author": "George Adam Smith",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1918,
+ "titles": [
+  "The Book of Deuteronomy"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.76,
+ "abbr": "smith-the-book-of-deuteronomy",
+ "books": [
+  5
+ ],
+ "gz": true,
+ "size": 382463,
+ "path": "modules/smith-the-book-of-deuteronomy",
+ "type": "commentary"
+}

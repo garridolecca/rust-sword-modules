@@ -1,0 +1,25 @@
+{
+ "name": "Charles Hodge: Commentaries",
+ "short": "Hodge",
+ "author": "Charles Hodge",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1846,
+ "titles": [
+  "A Commentary on the Epistle to the Ephesians",
+  "A Commentary on the Epistle to the Romans",
+  "Questions on the Epistle to the Romans: Designed for Bible Classes and Sunday Schools"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.96,
+ "abbr": "hodge-commentaries",
+ "books": [
+  45,
+  49
+ ],
+ "gz": true,
+ "size": 830512,
+ "path": "modules/hodge-commentaries",
+ "type": "commentary"
+}

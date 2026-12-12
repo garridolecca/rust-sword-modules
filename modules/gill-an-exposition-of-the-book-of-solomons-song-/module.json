@@ -1,0 +1,22 @@
+{
+ "name": "An Exposition of the Book of Solomon’s Song; Commonly Called Canticles",
+ "short": "Gill",
+ "author": "John Gill",
+ "kind": "verse",
+ "era": "18th century",
+ "year": 1854,
+ "titles": [
+  "An Exposition of the Book of Solomon’s Song; Commonly Called Canticles"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.99,
+ "abbr": "gill-an-exposition-of-the-book-of-solomons-song-",
+ "books": [
+  22
+ ],
+ "gz": true,
+ "size": 663356,
+ "path": "modules/gill-an-exposition-of-the-book-of-solomons-song-",
+ "type": "commentary"
+}

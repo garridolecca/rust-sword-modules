@@ -1,0 +1,22 @@
+{
+ "name": "The General Epistles: James, Peter, and Judas",
+ "short": "Moffatt",
+ "author": "James Moffatt",
+ "kind": "verse",
+ "era": "Other",
+ "year": null,
+ "titles": [
+  "The General Epistles: James, Peter, and Judas"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.59,
+ "abbr": "moffatt-the-general-epistles-james-peter-and-jud",
+ "books": [
+  59
+ ],
+ "gz": true,
+ "size": 155125,
+ "path": "modules/moffatt-the-general-epistles-james-peter-and-jud",
+ "type": "commentary"
+}

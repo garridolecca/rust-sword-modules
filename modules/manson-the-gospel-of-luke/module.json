@@ -1,0 +1,22 @@
+{
+ "name": "The Gospel of Luke",
+ "short": "Manson",
+ "author": "William Manson",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1930,
+ "titles": [
+  "The Gospel of Luke"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.91,
+ "abbr": "manson-the-gospel-of-luke",
+ "books": [
+  42
+ ],
+ "gz": true,
+ "size": 233365,
+ "path": "modules/manson-the-gospel-of-luke",
+ "type": "commentary"
+}

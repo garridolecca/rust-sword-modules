@@ -1,0 +1,27 @@
+{
+ "name": "H. C. G. Moule: Commentaries",
+ "short": "Moule",
+ "author": "H. C. G. Moule",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1891,
+ "titles": [
+  "The Epistle of Paul the Apostle to the Romans",
+  "The Epistle to the Ephesians",
+  "The Epistle to the Philippians",
+  "The Epistles to the Colossians and to Philemon"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.3,
+ "abbr": "moule-commentaries",
+ "books": [
+  50,
+  51,
+  57
+ ],
+ "gz": true,
+ "size": 310430,
+ "path": "modules/moule-commentaries",
+ "type": "commentary"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "The Epistle of Paul to the Galatians",
+ "short": "Duncan",
+ "author": "George S. Duncan",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1934,
+ "titles": [
+  "The Epistle of Paul to the Galatians"
+ ],
+ "license": "Public domain",
+ "source": "Public-domain edition (exported text)",
+ "confidence": 0.21,
+ "abbr": "duncan-the-epistle-of-paul-to-the-galatians",
+ "books": [
+  48
+ ],
+ "gz": true,
+ "size": 142643,
+ "path": "modules/duncan-the-epistle-of-paul-to-the-galatians",
+ "type": "commentary"
+}
