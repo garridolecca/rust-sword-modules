@@ -19,5 +19,10 @@
  "gz": true,
  "size": 350961,
  "path": "modules/plummer-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistles of S. John": "https://archive.org/details/epistlessjohn00plumgoog",
+  "Gospel according to St John": "https://archive.org/details/gospelaccordingtplum"
+ },
+ "version": 2
 }

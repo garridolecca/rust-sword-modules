@@ -18,5 +18,9 @@
  "gz": true,
  "size": 172733,
  "path": "modules/michael-the-epistle-of-paul-to-the-philippians",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle of Paul to the Philippians": "https://archive.org/details/epistleofpaultop00mich"
+ },
+ "version": 2
 }

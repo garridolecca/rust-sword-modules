@@ -31,5 +31,7 @@
  "gz": true,
  "size": 4513438,
  "path": "modules/nicoll-the-expositors-greek-testament",
- "type": "commentary"
+ "type": "commentary",
+ "links": {},
+ "version": 2
 }

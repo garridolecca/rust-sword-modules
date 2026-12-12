@@ -18,5 +18,9 @@
  "gz": true,
  "size": 166662,
  "path": "modules/lias-the-book-of-judges",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Judges": "https://archive.org/details/bookofjudges0000lias"
+ },
+ "version": 2
 }

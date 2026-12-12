@@ -94,5 +94,23 @@
  "gz": true,
  "size": 6067363,
  "path": "modules/owen-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Works of John Owen: Volume 1": "https://archive.org/details/worksofjohnowe01owen",
+  "Works of John Owen: Volume 10": "https://archive.org/details/worksofjohnowe10owen",
+  "Works of John Owen: Volume 11": "https://archive.org/details/worksofjohnowe11owen",
+  "Works of John Owen: Volume 13": "https://archive.org/details/worksofjohnowe13owen",
+  "Works of John Owen: Volume 14": "https://archive.org/details/worksofjohnowe14owen",
+  "Works of John Owen: Volume 15": "https://archive.org/details/worksofjohnowe15owen",
+  "Works of John Owen: Volume 17": "https://archive.org/details/owensworks17owenuoft",
+  "Works of John Owen: Volume 2": "https://archive.org/details/worksofjohnowe02owen",
+  "Works of John Owen: Volume 3": "https://archive.org/details/theworksofowen03owenuoft",
+  "Works of John Owen: Volume 4": "https://archive.org/details/worksofjohnowe04owen",
+  "Works of John Owen: Volume 5": "https://archive.org/details/worksofjohnowe05owen",
+  "Works of John Owen: Volume 6": "https://archive.org/details/worksofjohnowen06owenuoft",
+  "Works of John Owen: Volume 7": "https://archive.org/details/worksofjohnowe07owen",
+  "Works of John Owen: Volume 8": "https://archive.org/details/worksofjohnowe08owen",
+  "Works of John Owen: Volume 9": "https://archive.org/details/worksofjohnowe09owen"
+ },
+ "version": 2
 }

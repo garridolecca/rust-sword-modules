@@ -19,5 +19,7 @@
  "gz": true,
  "size": 2314907,
  "path": "modules/augustine-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {},
+ "version": 2
 }

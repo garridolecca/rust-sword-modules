@@ -84,5 +84,13 @@
  "gz": true,
  "size": 5147539,
  "path": "modules/brooks-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Complete Works of Thomas Brooks, Volume 1": "https://archive.org/details/completeworksoft01broo",
+  "Complete Works of Thomas Brooks, Volume 2": "https://archive.org/details/completeworksoft02broouoft",
+  "Complete Works of Thomas Brooks, Volume 3": "https://archive.org/details/completeworksoft03broo",
+  "Complete Works of Thomas Brooks, Volume 5": "https://archive.org/details/completeworksoft05broo",
+  "Complete Works of Thomas Brooks, Volume 6": "https://archive.org/details/completeworksoft06broo"
+ },
+ "version": 2
 }

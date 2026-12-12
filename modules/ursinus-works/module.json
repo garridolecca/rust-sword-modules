@@ -68,5 +68,9 @@
  "gz": true,
  "size": 757110,
  "path": "modules/ursinus-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Commentary of Dr. Zacharias Ursinus on the Heidelberg Catechism": "https://archive.org/details/commentaryofzach00ursiuoft"
+ },
+ "version": 2
 }

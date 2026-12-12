@@ -91,5 +91,21 @@
  "gz": true,
  "size": 3986296,
  "path": "modules/edwards-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Treatise concerning Religious Affections": "https://archive.org/details/treatiseconcerni1746edwa",
+  "Works of Jonathan Edwards, Volume 1": "https://archive.org/details/worksofjonathane01edwa",
+  "Works of Jonathan Edwards, Volume 2": "https://archive.org/details/worksofjonathane02edwa",
+  "Works of President Edwards, Volume I": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume II": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume III": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume IV": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume IX": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume V": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume VI": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume VII": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume VIII": "https://archive.org/details/worksofpresident04edwa",
+  "Works of President Edwards, Volume X": "https://archive.org/details/worksofpresident04edwa"
+ },
+ "version": 2
 }

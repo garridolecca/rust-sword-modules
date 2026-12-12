@@ -21,5 +21,10 @@
  "gz": true,
  "size": 318381,
  "path": "modules/plumptre-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "General Epistle of St. James": "https://archive.org/details/generalepistleof00plum",
+  "General Epistles of St Peter and St Jude": "https://archive.org/details/thegeneralepistl00plumuoft"
+ },
+ "version": 2
 }

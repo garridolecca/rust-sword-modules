@@ -18,5 +18,9 @@
  "gz": true,
  "size": 356068,
  "path": "modules/lumby-the-acts-of-the-apostles",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Acts of the Apostles": "https://archive.org/details/actsapostles00lumbgoog"
+ },
+ "version": 2
 }

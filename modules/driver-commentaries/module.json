@@ -22,5 +22,11 @@
  "gz": true,
  "size": 920415,
  "path": "modules/driver-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Daniel": "https://archive.org/details/bookdaniel00drivgoog",
+  "Book of Exodus": "https://archive.org/details/bookofexodusinre00driv",
+  "Books of Joel and Amos": "https://archive.org/details/booksofjoelamos00driv"
+ },
+ "version": 2
 }

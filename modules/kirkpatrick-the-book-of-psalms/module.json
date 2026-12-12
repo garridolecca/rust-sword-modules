@@ -18,5 +18,9 @@
  "gz": true,
  "size": 874356,
  "path": "modules/kirkpatrick-the-book-of-psalms",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Psalms": "https://archive.org/details/bookpsalms01kirkgoog"
+ },
+ "version": 2
 }

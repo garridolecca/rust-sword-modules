@@ -21,5 +21,10 @@
  "gz": true,
  "size": 353431,
  "path": "modules/streane-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Esther": "https://archive.org/details/bookofestherwith00streuoft",
+  "Book of the Prophet Jeremiah together with the Lamentations": "https://archive.org/details/bookofprophetjer00stre"
+ },
+ "version": 2
 }

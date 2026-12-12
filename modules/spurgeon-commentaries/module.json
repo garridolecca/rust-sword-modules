@@ -28,5 +28,16 @@
  "gz": true,
  "size": 3301207,
  "path": "modules/spurgeon-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Salt Cellars, Volume 1: Being a Collection of Proverbs, Together with Homily Notes Thereon": "https://archive.org/details/saltcellars0000chsp",
+  "Salt Cellars, Volume 2: Being a Collection of Proverbs, Together with Homily Notes Thereon": "https://archive.org/details/saltcellars0000chsp",
+  "Treasury of David, Volume 1: Psalms 1–26": "https://archive.org/details/thetreasuryofdav01spuruoft",
+  "Treasury of David, Volume 2: Psalms 27–57": "https://archive.org/details/treasuryofdavid02spuruoft",
+  "Treasury of David, Volume 3: Psalms 58–87": "https://archive.org/details/thetreasuryofdav03spuruoft",
+  "Treasury of David, Volume 4: Psalms 88–110": "https://archive.org/details/treasuryofdavid04spuruoft",
+  "Treasury of David, Volume 5: Psalms 111–119": "https://archive.org/details/bwb_T5-AQK-365",
+  "Treasury of David, Volume 6: Psalms 120–150": "https://archive.org/details/treasuryofdavid06spuruoft"
+ },
+ "version": 2
 }

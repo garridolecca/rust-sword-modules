@@ -18,5 +18,9 @@
  "gz": true,
  "size": 174869,
  "path": "modules/carr-the-gospel-according-to-st-matthew",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Gospel according to St Matthew": "https://archive.org/details/gospelaccording00carruoft"
+ },
+ "version": 2
 }

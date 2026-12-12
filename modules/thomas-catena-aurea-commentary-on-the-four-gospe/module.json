@@ -22,5 +22,12 @@
  "gz": true,
  "size": 1282129,
  "path": "modules/thomas-catena-aurea-commentary-on-the-four-gospe",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 1: St. Matthew": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas",
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 2: St. Mark": "https://archive.org/details/MSLat172_2",
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 3: St. Luke": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas",
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 4: St. John": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas"
+ },
+ "version": 2
 }

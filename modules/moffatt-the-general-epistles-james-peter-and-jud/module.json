@@ -18,5 +18,9 @@
  "gz": true,
  "size": 155125,
  "path": "modules/moffatt-the-general-epistles-james-peter-and-jud",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "General Epistles: James, Peter, and Judas": "https://archive.org/details/in.ernet.dli.2015.65521"
+ },
+ "version": 2
 }

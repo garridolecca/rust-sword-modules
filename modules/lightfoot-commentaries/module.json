@@ -25,5 +25,7 @@
  "gz": true,
  "size": 1112566,
  "path": "modules/lightfoot-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {},
+ "version": 2
 }

@@ -90,5 +90,20 @@
  "gz": true,
  "size": 8634195,
  "path": "modules/boston-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Whole Works of Thomas Boston, Volume 1: An Illustration of the Doctrines of the Christian Religion, Part 1": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 10: A Series of Sermons and the Christian Life Delineated": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 11: Discourses on Prayer": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 12: Memoirs of the Life, Times, and Writings of the Rev. Thomas Boston": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 2: An Illustration of the Doctrines of the Christian Religion, Part 2": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 3: Sermons, Part 1": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 4: Sermons, Part 2": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 5: A Soliloquy on the Art of Man-Fishing": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 6: Sermons and Discourses on Several Important Subjects in Divinity": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 7: An Explication of the Assembly’s Shorter Catechism": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 8: Human Nature in Its Fourfold State and a View of the Covenant of Grace": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+  "Whole Works of Thomas Boston, Volume 9: Sixty-Six Sermons": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773"
+ },
+ "version": 2
 }

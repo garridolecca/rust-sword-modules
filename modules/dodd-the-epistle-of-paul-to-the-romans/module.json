@@ -18,5 +18,9 @@
  "gz": true,
  "size": 184217,
  "path": "modules/dodd-the-epistle-of-paul-to-the-romans",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle of Paul to the Romans": "https://archive.org/details/epistleofpaultor0000dodd"
+ },
+ "version": 2
 }

@@ -21,5 +21,10 @@
  "gz": true,
  "size": 830512,
  "path": "modules/hodge-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle to the Ephesians": "https://archive.org/details/commentaryonepis75hodg",
+  "Epistle to the Romans": "https://archive.org/details/commentaryon1873hodg"
+ },
+ "version": 2
 }

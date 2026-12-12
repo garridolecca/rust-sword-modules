@@ -68,5 +68,9 @@
  "gz": true,
  "size": 446394,
  "path": "modules/fisher-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Marrow of Modern Divinity": "https://archive.org/details/marrowofmoderndi00fish"
+ },
+ "version": 2
 }

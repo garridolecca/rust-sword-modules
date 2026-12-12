@@ -20,5 +20,10 @@
  "gz": true,
  "size": 200318,
  "path": "modules/cooke-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Judges": "https://archive.org/details/bookofjudgesinre0000cook",
+  "Book of Ruth": "https://archive.org/details/bwb_S0-DHX-333"
+ },
+ "version": 2
 }

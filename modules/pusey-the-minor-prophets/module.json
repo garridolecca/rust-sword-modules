@@ -23,5 +23,10 @@
  "gz": true,
  "size": 1758126,
  "path": "modules/pusey-the-minor-prophets",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Minor Prophets, Volume 1": "https://archive.org/details/in.ernet.dli.2015.21375",
+  "Minor Prophets, Volume 2": "https://archive.org/details/in.ernet.dli.2015.21375"
+ },
+ "version": 2
 }

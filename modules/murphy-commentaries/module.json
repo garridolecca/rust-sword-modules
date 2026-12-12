@@ -18,5 +18,7 @@
  "gz": true,
  "size": 372865,
  "path": "modules/murphy-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {},
+ "version": 2
 }

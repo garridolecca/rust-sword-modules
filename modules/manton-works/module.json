@@ -98,5 +98,29 @@
  "gz": true,
  "size": 15717989,
  "path": "modules/manton-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Complete Works of Thomas Manton, Volume 1": "https://archive.org/details/completeworksoft01mantuoft",
+  "Complete Works of Thomas Manton, Volume 10": "https://archive.org/details/completeworksoft10mantuoft",
+  "Complete Works of Thomas Manton, Volume 11": "https://archive.org/details/completeworksoft11mantuoft",
+  "Complete Works of Thomas Manton, Volume 12": "https://archive.org/details/completeworkoft12mantuoft",
+  "Complete Works of Thomas Manton, Volume 13": "https://archive.org/details/completeworksoft13mantuoft",
+  "Complete Works of Thomas Manton, Volume 14": "https://archive.org/details/completeworksoft14mantuoft",
+  "Complete Works of Thomas Manton, Volume 15": "https://archive.org/details/completeworksoft15mantuoft",
+  "Complete Works of Thomas Manton, Volume 16": "https://archive.org/details/completeworksoft16mantuoft",
+  "Complete Works of Thomas Manton, Volume 17": "https://archive.org/details/completeworksoft17mantuoft",
+  "Complete Works of Thomas Manton, Volume 18": "https://archive.org/details/completeworksoft18mantuoft",
+  "Complete Works of Thomas Manton, Volume 19": "https://archive.org/details/completeworksoft19mantuoft",
+  "Complete Works of Thomas Manton, Volume 2": "https://archive.org/details/completeworksoft02mantuoft",
+  "Complete Works of Thomas Manton, Volume 20": "https://archive.org/details/compleeteworksoft20mantuoft",
+  "Complete Works of Thomas Manton, Volume 21": "https://archive.org/details/completeworksoft21mantuoft",
+  "Complete Works of Thomas Manton, Volume 22": "https://archive.org/details/completeworkoft22mantuoft",
+  "Complete Works of Thomas Manton, Volume 3": "https://archive.org/details/completeworksoft03mantuoft",
+  "Complete Works of Thomas Manton, Volume 5": "https://archive.org/details/completeworksoft05mantuoft",
+  "Complete Works of Thomas Manton, Volume 6": "https://archive.org/details/completeworksoft06mantuoft",
+  "Complete Works of Thomas Manton, Volume 7": "https://archive.org/details/completeworksoft07mantuoft",
+  "Complete Works of Thomas Manton, Volume 8": "https://archive.org/details/completeworksoft08mantuoft",
+  "Complete Works of Thomas Manton, Volume 9": "https://archive.org/details/completeworksoft09mantuoft"
+ },
+ "version": 2
 }

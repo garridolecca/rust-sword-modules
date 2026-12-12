@@ -18,5 +18,9 @@
  "gz": true,
  "size": 182372,
  "path": "modules/scott-the-epistles-of-paul-to-the-colossians-to-",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistles of Paul to the Colossians, to Philemon and to the Ephesians": "https://archive.org/details/epistlesofpaulto0000scot"
+ },
+ "version": 2
 }

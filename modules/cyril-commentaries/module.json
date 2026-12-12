@@ -21,5 +21,11 @@
  "gz": true,
  "size": 1094698,
  "path": "modules/cyril-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Commentary upon the Gospel according to S. Luke": "https://archive.org/details/commentaryuponth02cyriuoft",
+  "Gospel according to S. John, Volume 1": "https://archive.org/details/commentaryongosp01cyri",
+  "Gospel according to S. John, Volume 2": "https://archive.org/details/commentaryongosp02cyri"
+ },
+ "version": 2
 }

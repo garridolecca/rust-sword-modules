@@ -87,5 +87,13 @@
  "gz": true,
  "size": 3214986,
  "path": "modules/calvin-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Selection of the Most Celebrated Sermons of John Calvin": "https://archive.org/details/aselectionmostc02calvgoog",
+  "Christ the End of the Law: Being the Preface to the Geneva Bible of 1550": "https://archive.org/details/christendlawbei00calvgoog",
+  "Institutes of the Christian Religion": "https://archive.org/details/institutesofchr181601calv",
+  "Institutio Christianae Religionis": "https://archive.org/details/institutiochrist1559calv",
+  "Institution of Christian Religion": "https://archive.org/details/institutionofchr1574calv"
+ },
+ "version": 2
 }

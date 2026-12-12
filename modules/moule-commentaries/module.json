@@ -23,5 +23,12 @@
  "gz": true,
  "size": 310430,
  "path": "modules/moule-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle of Paul the Apostle to the Romans": "https://archive.org/details/epistleofpaulapo00mouluoft",
+  "Epistle to the Ephesians": "https://archive.org/details/epistletoephesi01moulgoog",
+  "Epistle to the Philippians": "https://archive.org/details/epistletophilipp00moul",
+  "Epistles to the Colossians and to Philemon": "https://archive.org/details/epistlestocoloss00mouluoft"
+ },
+ "version": 2
 }

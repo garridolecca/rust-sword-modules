@@ -18,5 +18,9 @@
  "gz": true,
  "size": 310663,
  "path": "modules/macgregor-the-gospel-of-john",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Gospel of John": "https://archive.org/details/in.ernet.dli.2015.167482"
+ },
+ "version": 2
 }

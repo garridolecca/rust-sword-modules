@@ -78,5 +78,9 @@
  "gz": true,
  "size": 936723,
  "path": "modules/ussher-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Body of Divinity: Or, the Sum and Substance of Christian Religion": "https://archive.org/details/bim_early-english-books-1641-1700_a-body-of-divinity-_ussher-james_1648"
+ },
+ "version": 2
 }

@@ -102,5 +102,31 @@
  "gz": true,
  "size": 6423126,
  "path": "modules/baxter-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Practical Works of the Rev. Richard Baxter: Volume I": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume II": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume III": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume IV": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume IX": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume V": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume VI": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume VII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume VIII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume X": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XI": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XIII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XIV": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XIX": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XV": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XVI": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XVII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XVIII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XX": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XXI": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XXII": "https://archive.org/details/practicalworksof01baxtuoft",
+  "Practical Works of the Rev. Richard Baxter: Volume XXIII": "https://archive.org/details/practicalworksof01baxtuoft"
+ },
+ "version": 2
 }

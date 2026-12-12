@@ -20,5 +20,10 @@
  "gz": true,
  "size": 381223,
  "path": "modules/maclear-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Joshua": "https://archive.org/details/bookofjoshua00macl",
+  "Gospel according to St Mark": "https://archive.org/details/gospelaccordingt00macluoft"
+ },
+ "version": 2
 }

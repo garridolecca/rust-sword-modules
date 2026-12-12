@@ -18,5 +18,9 @@
  "gz": true,
  "size": 461006,
  "path": "modules/luther-luthers-commentary-on-galatians",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Luther’s Commentary on Galatians": "https://archive.org/details/bim_eighteenth-century_a-commentary-on-the-gala_luther-martin_1796"
+ },
+ "version": 2
 }

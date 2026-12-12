@@ -20,5 +20,11 @@
  "gz": true,
  "size": 915879,
  "path": "modules/gregory-morals-on-the-book-of-job",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Morals on the Book of Job, Volume 1": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great",
+  "Morals on the Book of Job, Volume 2": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great",
+  "Morals on the Book of Job, Volume 3": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great"
+ },
+ "version": 2
 }

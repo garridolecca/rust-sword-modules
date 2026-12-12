@@ -82,5 +82,9 @@
  "gz": true,
  "size": 1886504,
  "path": "modules/watson-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Divine Cordial; The Saint’s Spiritual Delight; The Holy Eucharist; and Other Treatises": "https://archive.org/details/bim_early-english-books-1641-1700_a-divine-cordial-_watson-thomas_1663"
+ },
+ "version": 2
 }

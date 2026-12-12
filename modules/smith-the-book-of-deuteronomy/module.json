@@ -18,5 +18,9 @@
  "gz": true,
  "size": 382463,
  "path": "modules/smith-the-book-of-deuteronomy",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Deuteronomy": "https://archive.org/details/bookofdeuteronom0000sirg"
+ },
+ "version": 2
 }

@@ -20,5 +20,7 @@
  "gz": true,
  "size": 158624,
  "path": "modules/cheyne-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {},
+ "version": 2
 }

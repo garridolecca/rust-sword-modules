@@ -18,5 +18,9 @@
  "gz": true,
  "size": 307623,
  "path": "modules/john-commentary-on-the-epistle-to-the-galatians-",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle to the Galatians, and Homilies on the Epistle to the Ephesians": "https://archive.org/details/commentary00newmuoft"
+ },
+ "version": 2
 }

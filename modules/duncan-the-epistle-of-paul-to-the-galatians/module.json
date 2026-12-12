@@ -18,5 +18,9 @@
  "gz": true,
  "size": 142643,
  "path": "modules/duncan-the-epistle-of-paul-to-the-galatians",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle of Paul to the Galatians": "https://archive.org/details/in.ernet.dli.2015.65445"
+ },
+ "version": 2
 }

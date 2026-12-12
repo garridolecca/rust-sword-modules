@@ -19,5 +19,10 @@
  "gz": true,
  "size": 312650,
  "path": "modules/skinner-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of the Prophet Isaiah, Chapters I.–XXXIX.": "https://archive.org/details/bwb_C0-AUK-661",
+  "Book of the Prophet Isaiah, Chapters XL.–LXVI.": "https://archive.org/details/in.ernet.dli.2015.53239"
+ },
+ "version": 2
 }

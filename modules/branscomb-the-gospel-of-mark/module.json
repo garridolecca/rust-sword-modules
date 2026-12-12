@@ -18,5 +18,9 @@
  "gz": true,
  "size": 233783,
  "path": "modules/branscomb-the-gospel-of-mark",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Gospel of Mark": "https://archive.org/details/gospelofmark0002bran"
+ },
+ "version": 2
 }

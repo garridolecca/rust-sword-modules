@@ -21,5 +21,11 @@
  "gz": true,
  "size": 364142,
  "path": "modules/murray-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Have Mercy upon Me: The Prayer of the Penitent in the Fifty-First Psalm Explained and Applied": "https://archive.org/details/havemercyuponme0000reva",
+  "Let Us Draw Nigh!: The Way to a Life Abiding Continually in the Secret of God’s Presence: Meditations on Hebrews 10:19–25": "https://archive.org/details/letusdrawnigh0000andr",
+  "Holiest of All: An Hebrews": "https://archive.org/details/TheHoliestOfAll"
+ },
+ "version": 2
 }

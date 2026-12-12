@@ -27,7 +27,9 @@
    "gz": true,
    "size": 7477,
    "path": "modules/bridges-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "Charles H. Spurgeon: Sermons (by passage)",
@@ -169,7 +171,67 @@
    "gz": true,
    "size": 3483416,
    "path": "modules/spurgeon-sermons",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Able to the Uttermost: Twenty Gospel Sermons": "https://archive.org/details/abletouttermost20000char",
+    "According to Promise": "https://archive.org/details/accordingtopromi0000chsp",
+    "All of Grace: An Earnest Word with Those Who are Seeking Salvation by the Lord Jesus Christ": "https://archive.org/details/AllOfGraceSpurgeon",
+    "All-Round Ministry: Addresses to Ministers and Students": "https://archive.org/details/allroundministry0000spur",
+    "Farm Sermons": "https://archive.org/details/farmsermons00spurgoog",
+    "Only a Prayer Meeting: Forty Addresses at Metropolitan Tabernacle and Other Prayer-Meetings": "https://archive.org/details/onlyprayermeetin0000chsp",
+    "Speeches at Home and Abroad": "https://archive.org/details/speeches0000unse_n1x2",
+    "Teachings of Nature in the Kingdom of Grace": "https://archive.org/details/teachingsofnatur0000spur",
+    "Greatest Fight in the World": "https://archive.org/details/greatestfightinw0000spur",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. IX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. L": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LIV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LIX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LVI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LVII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LVIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LXI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LXII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. LXIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. VII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. VIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. X": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XIV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XIX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XL": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLIV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLIX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLVI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLVII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XLVIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XVI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XVII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XVIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXIV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXIX": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXV": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXVI": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXVII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXVIII": "https://archive.org/details/metropolitantab11spurgoog",
+    "Metropolitan Tabernacle Pulpit Sermons, Vol. XXX": "https://archive.org/details/metropolitantab11spurgoog"
+   },
+   "version": 2
   },
   {
    "name": "Charles H. Spurgeon: Works (by passage)",
@@ -259,7 +321,17 @@
    "gz": true,
    "size": 105800,
    "path": "modules/spurgeon-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Good Start: A Book for Young Men and Women": "https://archive.org/details/a-good-start-charles-h-spurgeon",
+    "Advice for Seekers": "https://archive.org/details/AdviceForSeekers",
+    "Around the Wicket Gate": "https://archive.org/details/aroundwicketgate00char",
+    "Feathers for Arrows": "https://archive.org/details/bwb_T4-AKD-209",
+    "Gleanings Among the Sheaves": "https://archive.org/details/gleaningsamongth42657gut",
+    "Our Own Hymn Book: A Collection of Psalms and Hymns for Public, Social and Private Worship": "https://archive.org/details/ourownhymnbook0000chsp",
+    "Soul Winner: How to Lead Sinners to the Saviour": "https://archive.org/details/soulwinner0000chsp"
+   },
+   "version": 2
   },
   {
    "name": "Edward Fisher: Works (by passage)",
@@ -331,7 +403,11 @@
    "gz": true,
    "size": 446394,
    "path": "modules/fisher-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Marrow of Modern Divinity": "https://archive.org/details/marrowofmoderndi00fish"
+   },
+   "version": 2
   },
   {
    "name": "Edward Polhill: Works (by passage)",
@@ -410,7 +486,9 @@
    "gz": true,
    "size": 796604,
    "path": "modules/polhill-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "James Ussher: Works (by passage)",
@@ -492,7 +570,11 @@
    "gz": true,
    "size": 936723,
    "path": "modules/ussher-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Body of Divinity: Or, the Sum and Substance of Christian Religion": "https://archive.org/details/bim_early-english-books-1641-1700_a-body-of-divinity-_ussher-james_1648"
+   },
+   "version": 2
   },
   {
    "name": "John Bunyan: Works (by passage)",
@@ -633,7 +715,37 @@
    "gz": true,
    "size": 5610157,
    "path": "modules/bunyan-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book for Boys and Girls": "https://archive.org/details/abookforboysand00browgoog",
+    "Case of Conscience Resolved": "https://archive.org/details/bim_early-english-books-1641-1700_a-case-of-conscience-res_bunyan-john_1683",
+    "Confession of My Faith": "https://archive.org/details/bim_early-english-books-1641-1700_a-confession-of-my-faith_bunyan-john_1672",
+    "Holy Life, or: The Beauty of Christianity": "https://archive.org/details/bim_early-english-books-1641-1700_a-holy-life-_bunyan-john_1684",
+    "Vindication of Gospel Truths Opened": "https://archive.org/details/bim_early-english-books-1475-1640_a-vindication-of-the-boo_bunyan-john_1657",
+    "Exhortation to Peace and Unity": "https://archive.org/details/anexhortationtop03614gut",
+    "Antichrist and His Ruin": "https://archive.org/details/bwb_S0-AUM-277",
+    "Christian Behaviour": "https://archive.org/details/bim_early-english-books-1641-1700_christian-behaviour-_bunyan-john_1663",
+    "Come and Welcome, to Jesus Christ": "https://archive.org/details/comewelcometojes00buny",
+    "Doctrine of the Law and Grace Unfolded": "https://archive.org/details/doctrinelawandg00bunygoog",
+    "Grace Abounding to the Chief of Sinners": "https://archive.org/details/graceaboundingt00bunygoog",
+    "Light for them that Sit in Darkness": "https://archive.org/details/bim_early-english-books-1641-1700_light-for-them-that-sit-_bunyan-john_1675",
+    "One Thing is Needful": "https://archive.org/details/bim_early-english-books-1641-1700_one-thing-is-needful-_bunyan-john",
+    "Reprobation Asserted": "https://archive.org/details/bim_early-english-books-1641-1700_reprobation-asserted-_bunyan-john_1696",
+    "Scriptural Poems": "https://archive.org/details/bim_early-english-books-1641-1700_scriptural-poems-_bunyan-john_1700",
+    "Some Gospel Truths Opened": "https://archive.org/details/bim_early-english-books-1641-1700_some-gospel-truths-opene_bunyan-john_1656",
+    "Acceptable Sacrifice": "https://archive.org/details/bim_early-english-books-1641-1700_the-acceptable-sacrifice_bunyan-john_1691",
+    "Greatness of the Soul": "https://archive.org/details/bim_early-english-books-1641-1700_the-greatness-of-the-sou_bunyan-john_1683",
+    "Heavenly Footman": "https://archive.org/details/theheavenlyfootm13750gut",
+    "Holy City, or: The New Jerusalem": "https://archive.org/details/bim_early-english-books-1641-1700_the-holy-city-_bunyan-john_1665_0",
+    "Holy War": "https://archive.org/details/holywar00adamgoog",
+    "Jerusalem Sinner Saved": "https://archive.org/details/jerusalemsinner00philgoog",
+    "Life and Death of Mr. Badman": "https://archive.org/details/lifedeathofmrbad00bunyiala",
+    "Pilgrim’s Progress": "https://archive.org/details/BunyanDePertisPilgrimProgressTigr",
+    "Riches of John Bunyan": "https://archive.org/details/richesofjohnbuny0000buny",
+    "Strait Gate": "https://archive.org/details/TheStraitGate",
+    "Treatise of the Fear of God": "https://archive.org/details/bim_early-english-books-1641-1700_a-treatise-of-the-fear-o_bunyan-john_1679"
+   },
+   "version": 2
   },
   {
    "name": "John Calvin: Works (by passage)",
@@ -724,7 +836,15 @@
    "gz": true,
    "size": 3214986,
    "path": "modules/calvin-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Selection of the Most Celebrated Sermons of John Calvin": "https://archive.org/details/aselectionmostc02calvgoog",
+    "Christ the End of the Law: Being the Preface to the Geneva Bible of 1550": "https://archive.org/details/christendlawbei00calvgoog",
+    "Institutes of the Christian Religion": "https://archive.org/details/institutesofchr181601calv",
+    "Institutio Christianae Religionis": "https://archive.org/details/institutiochrist1559calv",
+    "Institution of Christian Religion": "https://archive.org/details/institutionofchr1574calv"
+   },
+   "version": 2
   },
   {
    "name": "John Howe: Works (by passage)",
@@ -803,7 +923,13 @@
    "gz": true,
    "size": 914855,
    "path": "modules/howe-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Works of the Reverend John Howe, Volume 1": "https://archive.org/details/bim_eighteenth-century_the-works-of-the-late-re_howe-john_1724_1",
+    "Works of the Reverend John Howe, Volume 2": "https://archive.org/details/bim_eighteenth-century_the-works-of-the-late-re_howe-john_1724_2",
+    "Works of the Reverend John Howe, Volume 3": "https://archive.org/details/bim_eighteenth-century_the-works-of-the-late-re_howe-john_1724_2"
+   },
+   "version": 2
   },
   {
    "name": "John Owen: Works (by passage)",
@@ -901,7 +1027,25 @@
    "gz": true,
    "size": 6067363,
    "path": "modules/owen-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Works of John Owen: Volume 1": "https://archive.org/details/worksofjohnowe01owen",
+    "Works of John Owen: Volume 10": "https://archive.org/details/worksofjohnowe10owen",
+    "Works of John Owen: Volume 11": "https://archive.org/details/worksofjohnowe11owen",
+    "Works of John Owen: Volume 13": "https://archive.org/details/worksofjohnowe13owen",
+    "Works of John Owen: Volume 14": "https://archive.org/details/worksofjohnowe14owen",
+    "Works of John Owen: Volume 15": "https://archive.org/details/worksofjohnowe15owen",
+    "Works of John Owen: Volume 17": "https://archive.org/details/owensworks17owenuoft",
+    "Works of John Owen: Volume 2": "https://archive.org/details/worksofjohnowe02owen",
+    "Works of John Owen: Volume 3": "https://archive.org/details/theworksofowen03owenuoft",
+    "Works of John Owen: Volume 4": "https://archive.org/details/worksofjohnowe04owen",
+    "Works of John Owen: Volume 5": "https://archive.org/details/worksofjohnowe05owen",
+    "Works of John Owen: Volume 6": "https://archive.org/details/worksofjohnowen06owenuoft",
+    "Works of John Owen: Volume 7": "https://archive.org/details/worksofjohnowe07owen",
+    "Works of John Owen: Volume 8": "https://archive.org/details/worksofjohnowe08owen",
+    "Works of John Owen: Volume 9": "https://archive.org/details/worksofjohnowe09owen"
+   },
+   "version": 2
   },
   {
    "name": "Jonathan Edwards: Works (by passage)",
@@ -996,7 +1140,23 @@
    "gz": true,
    "size": 3986296,
    "path": "modules/edwards-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Treatise concerning Religious Affections": "https://archive.org/details/treatiseconcerni1746edwa",
+    "Works of Jonathan Edwards, Volume 1": "https://archive.org/details/worksofjonathane01edwa",
+    "Works of Jonathan Edwards, Volume 2": "https://archive.org/details/worksofjonathane02edwa",
+    "Works of President Edwards, Volume I": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume II": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume III": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume IV": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume IX": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume V": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume VI": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume VII": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume VIII": "https://archive.org/details/worksofpresident04edwa",
+    "Works of President Edwards, Volume X": "https://archive.org/details/worksofpresident04edwa"
+   },
+   "version": 2
   },
   {
    "name": "Martin Luther: Works (by passage)",
@@ -1081,7 +1241,16 @@
    "gz": true,
    "size": 522259,
    "path": "modules/luther-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Selection of the Most Celebrated Sermons of Martin Luther": "https://archive.org/details/aselectionmostc00luthgoog",
+    "Luther Primer: A Little Book of Goodly Excerpts from the Writings of Martin Luther": "https://archive.org/details/lutherprimer00luth",
+    "Martin Luther on the Bondage of the Will; To the Venerable Mister Erasmus of Rotterdam, 1525": "https://archive.org/details/martinlutheronth00luthuoft",
+    "Sermons on the Most Interesting Doctrines of the Gospel": "https://archive.org/details/sermonsonthemost00luthuoft",
+    "Sermons on the Passion of Christ": "https://archive.org/details/sermonsonpassion01luth",
+    "Spiritual Songs of Martin Luther: From the German": "https://archive.org/details/cu31924021739754"
+   },
+   "version": 2
   },
   {
    "name": "Richard Baxter: Works (by passage)",
@@ -1187,7 +1356,33 @@
    "gz": true,
    "size": 6423126,
    "path": "modules/baxter-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Practical Works of the Rev. Richard Baxter: Volume I": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume II": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume III": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume IV": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume IX": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume V": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume VI": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume VII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume VIII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume X": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XI": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XIII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XIV": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XIX": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XV": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XVI": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XVII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XVIII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XX": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XXI": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XXII": "https://archive.org/details/practicalworksof01baxtuoft",
+    "Practical Works of the Rev. Richard Baxter: Volume XXIII": "https://archive.org/details/practicalworksof01baxtuoft"
+   },
+   "version": 2
   },
   {
    "name": "Richard Sibbes: Works (by passage)",
@@ -1272,7 +1467,16 @@
    "gz": true,
    "size": 2584897,
    "path": "modules/sibbes-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Complete Works of Richard Sibbes, Volume 1": "https://archive.org/details/completeworksofr01sibbuoft",
+    "Complete Works of Richard Sibbes, Volume 2": "https://archive.org/details/completeworksofr02sibb",
+    "Complete Works of Richard Sibbes, Volume 3": "https://archive.org/details/completeworksofr03sibb",
+    "Complete Works of Richard Sibbes, Volume 4": "https://archive.org/details/completeworkso04sibb",
+    "Complete Works of Richard Sibbes, Volume 5": "https://archive.org/details/completeworksofr05sibb",
+    "Complete Works of Richard Sibbes, Volume 6": "https://archive.org/details/completeworksofr06sibb"
+   },
+   "version": 2
   },
   {
    "name": "Robert Traill: Works (by passage)",
@@ -1351,7 +1555,14 @@
    "gz": true,
    "size": 943404,
    "path": "modules/traill-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Works of Robert Traill, Volume 1": "https://archive.org/details/workslaterevere01traigoog",
+    "Works of Robert Traill, Volume 2": "https://archive.org/details/workslaterevere01traigoog",
+    "Works of Robert Traill, Volume 3": "https://archive.org/details/workslaterevere01traigoog",
+    "Works of Robert Traill, Volume 4": "https://archive.org/details/workslaterevere01traigoog"
+   },
+   "version": 2
   },
   {
    "name": "Thomas Boston: Works (by passage)",
@@ -1445,7 +1656,22 @@
    "gz": true,
    "size": 8634195,
    "path": "modules/boston-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Whole Works of Thomas Boston, Volume 1: An Illustration of the Doctrines of the Christian Religion, Part 1": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 10: A Series of Sermons and the Christian Life Delineated": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 11: Discourses on Prayer": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 12: Memoirs of the Life, Times, and Writings of the Rev. Thomas Boston": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 2: An Illustration of the Doctrines of the Christian Religion, Part 2": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 3: Sermons, Part 1": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 4: Sermons, Part 2": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 5: A Soliloquy on the Art of Man-Fishing": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 6: Sermons and Discourses on Several Important Subjects in Divinity": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 7: An Explication of the Assembly’s Shorter Catechism": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 8: Human Nature in Its Fourfold State and a View of the Covenant of Grace": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773",
+    "Whole Works of Thomas Boston, Volume 9: Sixty-Six Sermons": "https://archive.org/details/bim_eighteenth-century_the-whole-works-of-the-l_boston-thomas_1773"
+   },
+   "version": 2
   },
   {
    "name": "Thomas Brooks: Works (by passage)",
@@ -1533,7 +1759,15 @@
    "gz": true,
    "size": 5147539,
    "path": "modules/brooks-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Complete Works of Thomas Brooks, Volume 1": "https://archive.org/details/completeworksoft01broo",
+    "Complete Works of Thomas Brooks, Volume 2": "https://archive.org/details/completeworksoft02broouoft",
+    "Complete Works of Thomas Brooks, Volume 3": "https://archive.org/details/completeworksoft03broo",
+    "Complete Works of Thomas Brooks, Volume 5": "https://archive.org/details/completeworksoft05broo",
+    "Complete Works of Thomas Brooks, Volume 6": "https://archive.org/details/completeworksoft06broo"
+   },
+   "version": 2
   },
   {
    "name": "Thomas Goodwin: Works (by passage)",
@@ -1625,7 +1859,22 @@
    "gz": true,
    "size": 6758755,
    "path": "modules/goodwin-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Works of Thomas Goodwin, Vol. I": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. II": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. III": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. IV": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. IX": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. V": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. VI": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. VII": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. VIII": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. X": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. XI": "https://archive.org/details/theworksofthomas01gooduoft",
+    "Works of Thomas Goodwin, Vol. XII": "https://archive.org/details/theworksofthomas01gooduoft"
+   },
+   "version": 2
   },
   {
    "name": "Thomas Manton: Works (by passage)",
@@ -1727,7 +1976,31 @@
    "gz": true,
    "size": 15717989,
    "path": "modules/manton-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Complete Works of Thomas Manton, Volume 1": "https://archive.org/details/completeworksoft01mantuoft",
+    "Complete Works of Thomas Manton, Volume 10": "https://archive.org/details/completeworksoft10mantuoft",
+    "Complete Works of Thomas Manton, Volume 11": "https://archive.org/details/completeworksoft11mantuoft",
+    "Complete Works of Thomas Manton, Volume 12": "https://archive.org/details/completeworkoft12mantuoft",
+    "Complete Works of Thomas Manton, Volume 13": "https://archive.org/details/completeworksoft13mantuoft",
+    "Complete Works of Thomas Manton, Volume 14": "https://archive.org/details/completeworksoft14mantuoft",
+    "Complete Works of Thomas Manton, Volume 15": "https://archive.org/details/completeworksoft15mantuoft",
+    "Complete Works of Thomas Manton, Volume 16": "https://archive.org/details/completeworksoft16mantuoft",
+    "Complete Works of Thomas Manton, Volume 17": "https://archive.org/details/completeworksoft17mantuoft",
+    "Complete Works of Thomas Manton, Volume 18": "https://archive.org/details/completeworksoft18mantuoft",
+    "Complete Works of Thomas Manton, Volume 19": "https://archive.org/details/completeworksoft19mantuoft",
+    "Complete Works of Thomas Manton, Volume 2": "https://archive.org/details/completeworksoft02mantuoft",
+    "Complete Works of Thomas Manton, Volume 20": "https://archive.org/details/compleeteworksoft20mantuoft",
+    "Complete Works of Thomas Manton, Volume 21": "https://archive.org/details/completeworksoft21mantuoft",
+    "Complete Works of Thomas Manton, Volume 22": "https://archive.org/details/completeworkoft22mantuoft",
+    "Complete Works of Thomas Manton, Volume 3": "https://archive.org/details/completeworksoft03mantuoft",
+    "Complete Works of Thomas Manton, Volume 5": "https://archive.org/details/completeworksoft05mantuoft",
+    "Complete Works of Thomas Manton, Volume 6": "https://archive.org/details/completeworksoft06mantuoft",
+    "Complete Works of Thomas Manton, Volume 7": "https://archive.org/details/completeworksoft07mantuoft",
+    "Complete Works of Thomas Manton, Volume 8": "https://archive.org/details/completeworksoft08mantuoft",
+    "Complete Works of Thomas Manton, Volume 9": "https://archive.org/details/completeworksoft09mantuoft"
+   },
+   "version": 2
   },
   {
    "name": "Thomas Watson: Works (by passage)",
@@ -1813,7 +2086,11 @@
    "gz": true,
    "size": 1886504,
    "path": "modules/watson-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Divine Cordial; The Saint’s Spiritual Delight; The Holy Eucharist; and Other Treatises": "https://archive.org/details/bim_early-english-books-1641-1700_a-divine-cordial-_watson-thomas_1663"
+   },
+   "version": 2
   },
   {
    "name": "William Gurnall: Works (by passage)",
@@ -1887,7 +2164,9 @@
    "gz": true,
    "size": 316126,
    "path": "modules/gurnall-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "Zacharias Ursinus: Works (by passage)",
@@ -1959,7 +2238,11 @@
    "gz": true,
    "size": 757110,
    "path": "modules/ursinus-works",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Commentary of Dr. Zacharias Ursinus on the Heidelberg Catechism": "https://archive.org/details/commentaryofzach00ursiuoft"
+   },
+   "version": 2
   },
   {
    "name": "A. B. Davidson: Commentaries",
@@ -1986,7 +2269,13 @@
    "gz": true,
    "size": 750031,
    "path": "modules/davidson-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Job": "https://archive.org/details/bookofjob00davi",
+    "Book of the Prophet Ezekiel": "https://archive.org/details/ezekiel00davi",
+    "Books of Nahum, Habakkuk and Zephaniah": "https://archive.org/details/booksofnahumhaba00daviuoft"
+   },
+   "version": 2
   },
   {
    "name": "The Epistles to Timothy and Titus",
@@ -2008,7 +2297,11 @@
    "gz": true,
    "size": 270861,
    "path": "modules/humphreys-the-epistles-to-timothy-and-titus",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistles to Timothy and Titus": "https://archive.org/details/epistlestotimoth00humpuoft"
+   },
+   "version": 2
   },
   {
    "name": "The Book of Psalms",
@@ -2030,7 +2323,11 @@
    "gz": true,
    "size": 874356,
    "path": "modules/kirkpatrick-the-book-of-psalms",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Psalms": "https://archive.org/details/bookpsalms01kirkgoog"
+   },
+   "version": 2
   },
   {
    "name": "The Book of Numbers",
@@ -2052,7 +2349,11 @@
    "gz": true,
    "size": 134475,
    "path": "modules/mcneile-the-book-of-numbers",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Numbers": "https://archive.org/details/bookofnumbers00mcne"
+   },
+   "version": 2
   },
   {
    "name": "A. W. Streane: Commentaries",
@@ -2077,7 +2378,12 @@
    "gz": true,
    "size": 353431,
    "path": "modules/streane-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Esther": "https://archive.org/details/bookofestherwith00streuoft",
+    "Book of the Prophet Jeremiah together with the Lamentations": "https://archive.org/details/bookofprophetjer00stre"
+   },
+   "version": 2
   },
   {
    "name": "Albert Barnes: Commentaries",
@@ -2139,7 +2445,11 @@
    "gz": true,
    "size": 9101386,
    "path": "modules/barnes-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Exodus to Ruth": "https://archive.org/details/biblecommentarye00cook"
+   },
+   "version": 2
   },
   {
    "name": "Alfred A. Plummer: Commentaries",
@@ -2162,7 +2472,12 @@
    "gz": true,
    "size": 350961,
    "path": "modules/plummer-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistles of S. John": "https://archive.org/details/epistlessjohn00plumgoog",
+    "Gospel according to St John": "https://archive.org/details/gospelaccordingtplum"
+   },
+   "version": 2
   },
   {
    "name": "Song of Solomon",
@@ -2184,7 +2499,11 @@
    "gz": true,
    "size": 93734,
    "path": "modules/harper-song-of-solomon",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Song of Solomon": "https://archive.org/details/songofsolomonwit00harpuoft"
+   },
+   "version": 2
   },
   {
    "name": "Andrew Murray: Commentaries",
@@ -2209,7 +2528,13 @@
    "gz": true,
    "size": 364142,
    "path": "modules/murray-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Have Mercy upon Me: The Prayer of the Penitent in the Fifty-First Psalm Explained and Applied": "https://archive.org/details/havemercyuponme0000reva",
+    "Let Us Draw Nigh!: The Way to a Life Abiding Continually in the Secret of God’s Presence: Meditations on Hebrews 10:19–25": "https://archive.org/details/letusdrawnigh0000andr",
+    "Holiest of All: An Hebrews": "https://archive.org/details/TheHoliestOfAll"
+   },
+   "version": 2
   },
   {
    "name": "The Gospel according to St Matthew",
@@ -2231,7 +2556,11 @@
    "gz": true,
    "size": 174869,
    "path": "modules/carr-the-gospel-according-to-st-matthew",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Gospel according to St Matthew": "https://archive.org/details/gospelaccording00carruoft"
+   },
+   "version": 2
   },
   {
    "name": "Augustine of Hippo: Commentaries",
@@ -2254,7 +2583,9 @@
    "gz": true,
    "size": 2314907,
    "path": "modules/augustine-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "The Gospel of Mark",
@@ -2276,7 +2607,11 @@
    "gz": true,
    "size": 233783,
    "path": "modules/branscomb-the-gospel-of-mark",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Gospel of Mark": "https://archive.org/details/gospelofmark0002bran"
+   },
+   "version": 2
   },
   {
    "name": "The Epistle of Paul to the Romans",
@@ -2298,7 +2633,11 @@
    "gz": true,
    "size": 184217,
    "path": "modules/dodd-the-epistle-of-paul-to-the-romans",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle of Paul to the Romans": "https://archive.org/details/epistleofpaultor0000dodd"
+   },
+   "version": 2
   },
   {
    "name": "Charles H. Spurgeon: Commentaries",
@@ -2330,7 +2669,18 @@
    "gz": true,
    "size": 3301207,
    "path": "modules/spurgeon-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Salt Cellars, Volume 1: Being a Collection of Proverbs, Together with Homily Notes Thereon": "https://archive.org/details/saltcellars0000chsp",
+    "Salt Cellars, Volume 2: Being a Collection of Proverbs, Together with Homily Notes Thereon": "https://archive.org/details/saltcellars0000chsp",
+    "Treasury of David, Volume 1: Psalms 1–26": "https://archive.org/details/thetreasuryofdav01spuruoft",
+    "Treasury of David, Volume 2: Psalms 27–57": "https://archive.org/details/treasuryofdavid02spuruoft",
+    "Treasury of David, Volume 3: Psalms 58–87": "https://archive.org/details/thetreasuryofdav03spuruoft",
+    "Treasury of David, Volume 4: Psalms 88–110": "https://archive.org/details/treasuryofdavid04spuruoft",
+    "Treasury of David, Volume 5: Psalms 111–119": "https://archive.org/details/bwb_T5-AQK-365",
+    "Treasury of David, Volume 6: Psalms 120–150": "https://archive.org/details/treasuryofdavid06spuruoft"
+   },
+   "version": 2
   },
   {
    "name": "Charles Hodge: Commentaries",
@@ -2355,7 +2705,12 @@
    "gz": true,
    "size": 830512,
    "path": "modules/hodge-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle to the Ephesians": "https://archive.org/details/commentaryonepis75hodg",
+    "Epistle to the Romans": "https://archive.org/details/commentaryon1873hodg"
+   },
+   "version": 2
   },
   {
    "name": "Cyril of Alexandria: Commentaries",
@@ -2380,7 +2735,13 @@
    "gz": true,
    "size": 1094698,
    "path": "modules/cyril-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Commentary upon the Gospel according to S. Luke": "https://archive.org/details/commentaryuponth02cyriuoft",
+    "Gospel according to S. John, Volume 1": "https://archive.org/details/commentaryongosp01cyri",
+    "Gospel according to S. John, Volume 2": "https://archive.org/details/commentaryongosp02cyri"
+   },
+   "version": 2
   },
   {
    "name": "The Minor Prophets",
@@ -2407,7 +2768,12 @@
    "gz": true,
    "size": 1758126,
    "path": "modules/pusey-the-minor-prophets",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Minor Prophets, Volume 1": "https://archive.org/details/in.ernet.dli.2015.21375",
+    "Minor Prophets, Volume 2": "https://archive.org/details/in.ernet.dli.2015.21375"
+   },
+   "version": 2
   },
   {
    "name": "The Epistles of Paul to the Colossians, to Philemon and to the Ephesians",
@@ -2429,7 +2795,11 @@
    "gz": true,
    "size": 182372,
    "path": "modules/scott-the-epistles-of-paul-to-the-colossians-to-",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistles of Paul to the Colossians, to Philemon and to the Ephesians": "https://archive.org/details/epistlesofpaulto0000scot"
+   },
+   "version": 2
   },
   {
    "name": "The Epistle to the Galatians",
@@ -2451,7 +2821,11 @@
    "gz": true,
    "size": 95270,
    "path": "modules/perowne-the-epistle-to-the-galatians",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle to the Galatians": "https://archive.org/details/epistletogalati03perogoog"
+   },
+   "version": 2
   },
   {
    "name": "E. H. Plumptre: Commentaries",
@@ -2476,7 +2850,12 @@
    "gz": true,
    "size": 318381,
    "path": "modules/plumptre-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "General Epistle of St. James": "https://archive.org/details/generalepistleof00plum",
+    "General Epistles of St Peter and St Jude": "https://archive.org/details/thegeneralepistl00plumuoft"
+   },
+   "version": 2
   },
   {
    "name": "The Acts of the Apostles",
@@ -2498,7 +2877,11 @@
    "gz": true,
    "size": 186703,
    "path": "modules/foakes-jackson-the-acts-of-the-apostles",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Acts of the Apostles": "https://archive.org/details/thebeginningsofc05unknuoft"
+   },
+   "version": 2
   },
   {
    "name": "Frederic William Farrar: Commentaries",
@@ -2522,7 +2905,12 @@
    "gz": true,
    "size": 881686,
    "path": "modules/farrar-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle of Paul the Apostle to the Hebrews": "https://archive.org/details/epistleofpaulapo00farr",
+    "Gospel according to St Luke": "https://archive.org/details/gospelaccording14unkngoog"
+   },
+   "version": 2
   },
   {
    "name": "G. A. Cooke: Commentaries",
@@ -2546,7 +2934,12 @@
    "gz": true,
    "size": 200318,
    "path": "modules/cooke-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Judges": "https://archive.org/details/bookofjudgesinre0000cook",
+    "Book of Ruth": "https://archive.org/details/bwb_S0-DHX-333"
+   },
+   "version": 2
   },
   {
    "name": "G. F. Maclear: Commentaries",
@@ -2570,7 +2963,12 @@
    "gz": true,
    "size": 381223,
    "path": "modules/maclear-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Joshua": "https://archive.org/details/bookofjoshua00macl",
+    "Gospel according to St Mark": "https://archive.org/details/gospelaccordingt00macluoft"
+   },
+   "version": 2
   },
   {
    "name": "The Gospel of John",
@@ -2592,7 +2990,11 @@
    "gz": true,
    "size": 310663,
    "path": "modules/macgregor-the-gospel-of-john",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Gospel of John": "https://archive.org/details/in.ernet.dli.2015.167482"
+   },
+   "version": 2
   },
   {
    "name": "The Book of Deuteronomy",
@@ -2614,7 +3016,11 @@
    "gz": true,
    "size": 382463,
    "path": "modules/smith-the-book-of-deuteronomy",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Deuteronomy": "https://archive.org/details/bookofdeuteronom0000sirg"
+   },
+   "version": 2
   },
   {
    "name": "The Epistle of Paul to the Galatians",
@@ -2636,7 +3042,11 @@
    "gz": true,
    "size": 142643,
    "path": "modules/duncan-the-epistle-of-paul-to-the-galatians",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle of Paul to the Galatians": "https://archive.org/details/in.ernet.dli.2015.65445"
+   },
+   "version": 2
   },
   {
    "name": "Morals on the Book of Job",
@@ -2660,7 +3070,13 @@
    "gz": true,
    "size": 915879,
    "path": "modules/gregory-morals-on-the-book-of-job",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Morals on the Book of Job, Volume 1": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great",
+    "Morals on the Book of Job, Volume 2": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great",
+    "Morals on the Book of Job, Volume 3": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great"
+   },
+   "version": 2
   },
   {
    "name": "H. C. G. Moule: Commentaries",
@@ -2687,7 +3103,14 @@
    "gz": true,
    "size": 310430,
    "path": "modules/moule-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle of Paul the Apostle to the Romans": "https://archive.org/details/epistleofpaulapo00mouluoft",
+    "Epistle to the Ephesians": "https://archive.org/details/epistletoephesi01moulgoog",
+    "Epistle to the Philippians": "https://archive.org/details/epistletophilipp00moul",
+    "Epistles to the Colossians and to Philemon": "https://archive.org/details/epistlestocoloss00mouluoft"
+   },
+   "version": 2
   },
   {
    "name": "Herbert Edward Ryle: Commentaries",
@@ -2710,7 +3133,12 @@
    "gz": true,
    "size": 348577,
    "path": "modules/ryle-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Genesis": "https://archive.org/details/bookofgenesisinr1921ryle",
+    "Books of Ezra and Nehemiah": "https://archive.org/details/booksofezranehem00ryleuoft"
+   },
+   "version": 2
   },
   {
    "name": "J. C. Ryle: Commentaries",
@@ -2741,7 +3169,17 @@
    "gz": true,
    "size": 1389846,
    "path": "modules/ryle-commentaries-2",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Expository Thoughts on John, Vol. 1": "https://archive.org/details/expositorythough0000ryle_q0p6",
+    "Expository Thoughts on John, Vol. 2": "https://archive.org/details/expositorythough0002ryle",
+    "Expository Thoughts on John, Vol. 3": "https://archive.org/details/expositorythough0000ryle_q0p6",
+    "Expository Thoughts on Luke, Vol. 1": "https://archive.org/details/expositorythough0000ryle_q5x3",
+    "Expository Thoughts on Luke, Vol. 2": "https://archive.org/details/expositorythough0000ryle_q5x3",
+    "Expository Thoughts on Mark": "https://archive.org/details/expositorythough00ryleiala",
+    "Expository Thoughts on Matthew": "https://archive.org/details/expositorythough0000ryle"
+   },
+   "version": 2
   },
   {
    "name": "The Epistle of Paul to the Philippians",
@@ -2763,7 +3201,11 @@
    "gz": true,
    "size": 172733,
    "path": "modules/michael-the-epistle-of-paul-to-the-philippians",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle of Paul to the Philippians": "https://archive.org/details/epistleofpaultop00mich"
+   },
+   "version": 2
   },
   {
    "name": "The Book of Judges",
@@ -2785,7 +3227,11 @@
    "gz": true,
    "size": 166662,
    "path": "modules/lias-the-book-of-judges",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Judges": "https://archive.org/details/bookofjudges0000lias"
+   },
+   "version": 2
   },
   {
    "name": "The Acts of the Apostles",
@@ -2807,7 +3253,11 @@
    "gz": true,
    "size": 356068,
    "path": "modules/lumby-the-acts-of-the-apostles",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Acts of the Apostles": "https://archive.org/details/actsapostles00lumbgoog"
+   },
+   "version": 2
   },
   {
    "name": "James G. Murphy: Commentaries",
@@ -2829,7 +3279,9 @@
    "gz": true,
    "size": 372865,
    "path": "modules/murphy-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "The General Epistles: James, Peter, and Judas",
@@ -2851,7 +3303,11 @@
    "gz": true,
    "size": 155125,
    "path": "modules/moffatt-the-general-epistles-james-peter-and-jud",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "General Epistles: James, Peter, and Judas": "https://archive.org/details/in.ernet.dli.2015.65521"
+   },
+   "version": 2
   },
   {
    "name": "Jamieson-Fausset-Brown Commentary",
@@ -2890,7 +3346,16 @@
    "gz": true,
    "size": 8693920,
    "path": "modules/jfb",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. I: Genesis–Deuteronomy": "https://archive.org/details/commentarycritic02jami",
+    "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. II: Joshua–Esther": "https://archive.org/details/commentarycritic02jami",
+    "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. III: Job–Isaiah": "https://archive.org/details/commentarycritic02jami",
+    "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. IV: Jeremiah–Malachi": "https://archive.org/details/commentarycritic02jami",
+    "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. V: Matthew–John": "https://archive.org/details/commentarycritic02jami",
+    "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. VI: Acts–Revelation": "https://archive.org/details/commentarycritic02jami"
+   },
+   "version": 2
   },
   {
    "name": "An Exposition of the First Ten Chapters of Genesis",
@@ -2912,7 +3377,9 @@
    "gz": true,
    "size": 161102,
    "path": "modules/bunyan-an-exposition-of-the-first-ten-chapters-o",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "Commentary on the Epistle to the Galatians, and Homilies on the Epistle to the Ephesians",
@@ -2934,7 +3401,11 @@
    "gz": true,
    "size": 307623,
    "path": "modules/john-commentary-on-the-epistle-to-the-galatians-",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle to the Galatians, and Homilies on the Epistle to the Ephesians": "https://archive.org/details/commentary00newmuoft"
+   },
+   "version": 2
   },
   {
    "name": "An Exposition of the Book of Solomon’s Song; Commonly Called Canticles",
@@ -2956,7 +3427,9 @@
    "gz": true,
    "size": 663356,
    "path": "modules/gill-an-exposition-of-the-book-of-solomons-song-",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "John Lightfoot: Commentaries",
@@ -2985,7 +3458,9 @@
    "gz": true,
    "size": 1112566,
    "path": "modules/lightfoot-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "An Exposition of the Epistle to the Hebrews",
@@ -3012,7 +3487,16 @@
    "gz": true,
    "size": 3285133,
    "path": "modules/owen-an-exposition-of-the-epistle-to-the-hebrews",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Hebrews, Volume 1": "https://archive.org/details/expositionof01owen",
+    "Hebrews, Volume 2": "https://archive.org/details/expositionofepis02owen",
+    "Hebrews, Volume 3": "https://archive.org/details/expositionofepis03owen",
+    "Hebrews, Volume 4": "https://archive.org/details/expositionof04owen",
+    "Hebrews, Volume 5": "https://archive.org/details/expositionofepis0005owen",
+    "Hebrews, Volume 6": "https://archive.org/details/expositionofepis0000owen_i6i0"
+   },
+   "version": 2
   },
   {
    "name": "John Skinner: Commentaries",
@@ -3035,7 +3519,12 @@
    "gz": true,
    "size": 312650,
    "path": "modules/skinner-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of the Prophet Isaiah, Chapters I.–XXXIX.": "https://archive.org/details/bwb_C0-AUK-661",
+    "Book of the Prophet Isaiah, Chapters XL.–LXVI.": "https://archive.org/details/in.ernet.dli.2015.53239"
+   },
+   "version": 2
   },
   {
    "name": "Luther’s Commentary on Galatians",
@@ -3057,7 +3546,11 @@
    "gz": true,
    "size": 461006,
    "path": "modules/luther-luthers-commentary-on-galatians",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Luther’s Commentary on Galatians": "https://archive.org/details/bim_eighteenth-century_a-commentary-on-the-gala_luther-martin_1796"
+   },
+   "version": 2
   },
   {
    "name": "Philip Schaff: Commentaries",
@@ -3082,7 +3575,9 @@
    "gz": true,
    "size": 2290943,
    "path": "modules/schaff-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "Samuel Rolles Driver: Commentaries",
@@ -3108,7 +3603,13 @@
    "gz": true,
    "size": 920415,
    "path": "modules/driver-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Book of Daniel": "https://archive.org/details/bookdaniel00drivgoog",
+    "Book of Exodus": "https://archive.org/details/bookofexodusinre00driv",
+    "Books of Joel and Amos": "https://archive.org/details/booksofjoelamos00driv"
+   },
+   "version": 2
   },
   {
    "name": "T. T. Perowne: Commentaries",
@@ -3137,7 +3638,12 @@
    "gz": true,
    "size": 371182,
    "path": "modules/perowne-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Haggai and Zechariah": "https://archive.org/details/haggaizechariahw00pero",
+    "Obadiah and Jonah": "https://archive.org/details/obadiahjonahwith00perouoft"
+   },
+   "version": 2
   },
   {
    "name": "Theodore H. Robinson: Commentaries",
@@ -3161,7 +3667,12 @@
    "gz": true,
    "size": 322956,
    "path": "modules/robinson-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Epistle to the Hebrews": "https://archive.org/details/epistletohebrews0000robi",
+    "Gospel of Matthew": "https://archive.org/details/gospelofmatthew00robi"
+   },
+   "version": 2
   },
   {
    "name": "Catena Aurea: Commentary on the Four Gospels, Collected out of the Works of the Fathers",
@@ -3187,7 +3698,14 @@
    "gz": true,
    "size": 1282129,
    "path": "modules/thomas-catena-aurea-commentary-on-the-four-gospe",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 1: St. Matthew": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas",
+    "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 2: St. Mark": "https://archive.org/details/MSLat172_2",
+    "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 3: St. Luke": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas",
+    "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 4: St. John": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas"
+   },
+   "version": 2
   },
   {
    "name": "Thomas Kelly Cheyne: Commentaries",
@@ -3211,7 +3729,9 @@
    "gz": true,
    "size": 158624,
    "path": "modules/cheyne-commentaries",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "Commentary on the Book of James (The Complete Works of Thomas Manton, vol. 4)",
@@ -3233,7 +3753,9 @@
    "gz": true,
    "size": 604802,
    "path": "modules/manton-commentary-on-the-book-of-james-the-compl",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "The Expositor’s Greek Testament",
@@ -3268,7 +3790,9 @@
    "gz": true,
    "size": 4513438,
    "path": "modules/nicoll-the-expositors-greek-testament",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "A Commentary on the Whole Epistle to the Hebrews",
@@ -3291,7 +3815,9 @@
    "gz": true,
    "size": 1390411,
    "path": "modules/gouge-a-commentary-on-the-whole-epistle-to-the-h",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {},
+   "version": 2
   },
   {
    "name": "The Revelation of S. John the Divine",
@@ -3314,7 +3840,11 @@
    "gz": true,
    "size": 193097,
    "path": "modules/simcox-the-revelation-of-s-john-the-divine",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Revelation of S. John the Divine": "https://archive.org/details/revelationofsjoh00simcrich"
+   },
+   "version": 2
   },
   {
    "name": "The Gospel of Luke",
@@ -3336,7 +3866,11 @@
    "gz": true,
    "size": 233365,
    "path": "modules/manson-the-gospel-of-luke",
-   "type": "commentary"
+   "type": "commentary",
+   "links": {
+    "Gospel of Luke": "https://archive.org/details/gospelofluke0003mans"
+   },
+   "version": 2
   }
  ]
 }

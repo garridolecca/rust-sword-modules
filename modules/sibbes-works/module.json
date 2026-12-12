@@ -81,5 +81,14 @@
  "gz": true,
  "size": 2584897,
  "path": "modules/sibbes-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Complete Works of Richard Sibbes, Volume 1": "https://archive.org/details/completeworksofr01sibbuoft",
+  "Complete Works of Richard Sibbes, Volume 2": "https://archive.org/details/completeworksofr02sibb",
+  "Complete Works of Richard Sibbes, Volume 3": "https://archive.org/details/completeworksofr03sibb",
+  "Complete Works of Richard Sibbes, Volume 4": "https://archive.org/details/completeworkso04sibb",
+  "Complete Works of Richard Sibbes, Volume 5": "https://archive.org/details/completeworksofr05sibb",
+  "Complete Works of Richard Sibbes, Volume 6": "https://archive.org/details/completeworksofr06sibb"
+ },
+ "version": 2
 }

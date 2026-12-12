@@ -86,5 +86,15 @@
  "gz": true,
  "size": 105800,
  "path": "modules/spurgeon-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Good Start: A Book for Young Men and Women": "https://archive.org/details/a-good-start-charles-h-spurgeon",
+  "Advice for Seekers": "https://archive.org/details/AdviceForSeekers",
+  "Around the Wicket Gate": "https://archive.org/details/aroundwicketgate00char",
+  "Feathers for Arrows": "https://archive.org/details/bwb_T4-AKD-209",
+  "Gleanings Among the Sheaves": "https://archive.org/details/gleaningsamongth42657gut",
+  "Our Own Hymn Book: A Collection of Psalms and Hymns for Public, Social and Private Worship": "https://archive.org/details/ourownhymnbook0000chsp",
+  "Soul Winner: How to Lead Sinners to the Saviour": "https://archive.org/details/soulwinner0000chsp"
+ },
+ "version": 2
 }

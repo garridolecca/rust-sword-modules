@@ -18,5 +18,9 @@
  "gz": true,
  "size": 186703,
  "path": "modules/foakes-jackson-the-acts-of-the-apostles",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Acts of the Apostles": "https://archive.org/details/thebeginningsofc05unknuoft"
+ },
+ "version": 2
 }

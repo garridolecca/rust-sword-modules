@@ -18,5 +18,9 @@
  "gz": true,
  "size": 233365,
  "path": "modules/manson-the-gospel-of-luke",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Gospel of Luke": "https://archive.org/details/gospelofluke0003mans"
+ },
+ "version": 2
 }

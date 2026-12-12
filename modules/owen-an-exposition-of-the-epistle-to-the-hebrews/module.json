@@ -23,5 +23,14 @@
  "gz": true,
  "size": 3285133,
  "path": "modules/owen-an-exposition-of-the-epistle-to-the-hebrews",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Hebrews, Volume 1": "https://archive.org/details/expositionof01owen",
+  "Hebrews, Volume 2": "https://archive.org/details/expositionofepis02owen",
+  "Hebrews, Volume 3": "https://archive.org/details/expositionofepis03owen",
+  "Hebrews, Volume 4": "https://archive.org/details/expositionof04owen",
+  "Hebrews, Volume 5": "https://archive.org/details/expositionofepis0005owen",
+  "Hebrews, Volume 6": "https://archive.org/details/expositionofepis0000owen_i6i0"
+ },
+ "version": 2
 }

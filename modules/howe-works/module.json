@@ -75,5 +75,11 @@
  "gz": true,
  "size": 914855,
  "path": "modules/howe-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Works of the Reverend John Howe, Volume 1": "https://archive.org/details/bim_eighteenth-century_the-works-of-the-late-re_howe-john_1724_1",
+  "Works of the Reverend John Howe, Volume 2": "https://archive.org/details/bim_eighteenth-century_the-works-of-the-late-re_howe-john_1724_2",
+  "Works of the Reverend John Howe, Volume 3": "https://archive.org/details/bim_eighteenth-century_the-works-of-the-late-re_howe-john_1724_2"
+ },
+ "version": 2
 }

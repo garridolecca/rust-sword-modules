@@ -27,5 +27,15 @@
  "gz": true,
  "size": 1389846,
  "path": "modules/ryle-commentaries-2",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Expository Thoughts on John, Vol. 1": "https://archive.org/details/expositorythough0000ryle_q0p6",
+  "Expository Thoughts on John, Vol. 2": "https://archive.org/details/expositorythough0002ryle",
+  "Expository Thoughts on John, Vol. 3": "https://archive.org/details/expositorythough0000ryle_q0p6",
+  "Expository Thoughts on Luke, Vol. 1": "https://archive.org/details/expositorythough0000ryle_q5x3",
+  "Expository Thoughts on Luke, Vol. 2": "https://archive.org/details/expositorythough0000ryle_q5x3",
+  "Expository Thoughts on Mark": "https://archive.org/details/expositorythough00ryleiala",
+  "Expository Thoughts on Matthew": "https://archive.org/details/expositorythough0000ryle"
+ },
+ "version": 2
 }

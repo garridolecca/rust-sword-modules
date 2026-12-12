@@ -88,5 +88,20 @@
  "gz": true,
  "size": 6758755,
  "path": "modules/goodwin-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Works of Thomas Goodwin, Vol. I": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. II": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. III": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. IV": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. IX": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. V": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. VI": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. VII": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. VIII": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. X": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. XI": "https://archive.org/details/theworksofthomas01gooduoft",
+  "Works of Thomas Goodwin, Vol. XII": "https://archive.org/details/theworksofthomas01gooduoft"
+ },
+ "version": 2
 }

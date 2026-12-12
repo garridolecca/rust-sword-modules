@@ -20,5 +20,10 @@
  "gz": true,
  "size": 322956,
  "path": "modules/robinson-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle to the Hebrews": "https://archive.org/details/epistletohebrews0000robi",
+  "Gospel of Matthew": "https://archive.org/details/gospelofmatthew00robi"
+ },
+ "version": 2
 }

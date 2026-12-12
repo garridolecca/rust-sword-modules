@@ -23,5 +23,11 @@
  "gz": true,
  "size": 750031,
  "path": "modules/davidson-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Job": "https://archive.org/details/bookofjob00davi",
+  "Book of the Prophet Ezekiel": "https://archive.org/details/ezekiel00davi",
+  "Books of Nahum, Habakkuk and Zephaniah": "https://archive.org/details/booksofnahumhaba00daviuoft"
+ },
+ "version": 2
 }

@@ -81,5 +81,14 @@
  "gz": true,
  "size": 522259,
  "path": "modules/luther-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Selection of the Most Celebrated Sermons of Martin Luther": "https://archive.org/details/aselectionmostc00luthgoog",
+  "Luther Primer: A Little Book of Goodly Excerpts from the Writings of Martin Luther": "https://archive.org/details/lutherprimer00luth",
+  "Martin Luther on the Bondage of the Will; To the Venerable Mister Erasmus of Rotterdam, 1525": "https://archive.org/details/martinlutheronth00luthuoft",
+  "Sermons on the Most Interesting Doctrines of the Gospel": "https://archive.org/details/sermonsonthemost00luthuoft",
+  "Sermons on the Passion of Christ": "https://archive.org/details/sermonsonpassion01luth",
+  "Spiritual Songs of Martin Luther: From the German": "https://archive.org/details/cu31924021739754"
+ },
+ "version": 2
 }

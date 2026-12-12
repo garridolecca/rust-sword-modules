@@ -25,5 +25,10 @@
  "gz": true,
  "size": 371182,
  "path": "modules/perowne-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Haggai and Zechariah": "https://archive.org/details/haggaizechariahw00pero",
+  "Obadiah and Jonah": "https://archive.org/details/obadiahjonahwith00perouoft"
+ },
+ "version": 2
 }

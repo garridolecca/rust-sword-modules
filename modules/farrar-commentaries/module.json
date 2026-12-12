@@ -20,5 +20,10 @@
  "gz": true,
  "size": 881686,
  "path": "modules/farrar-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistle of Paul the Apostle to the Hebrews": "https://archive.org/details/epistleofpaulapo00farr",
+  "Gospel according to St Luke": "https://archive.org/details/gospelaccording14unkngoog"
+ },
+ "version": 2
 }

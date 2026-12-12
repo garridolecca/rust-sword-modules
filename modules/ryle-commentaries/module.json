@@ -19,5 +19,10 @@
  "gz": true,
  "size": 348577,
  "path": "modules/ryle-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Genesis": "https://archive.org/details/bookofgenesisinr1921ryle",
+  "Books of Ezra and Nehemiah": "https://archive.org/details/booksofezranehem00ryleuoft"
+ },
+ "version": 2
 }

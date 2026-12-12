@@ -18,5 +18,9 @@
  "gz": true,
  "size": 134475,
  "path": "modules/mcneile-the-book-of-numbers",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Book of Numbers": "https://archive.org/details/bookofnumbers00mcne"
+ },
+ "version": 2
 }

@@ -70,5 +70,7 @@
  "gz": true,
  "size": 316126,
  "path": "modules/gurnall-works",
- "type": "commentary"
+ "type": "commentary",
+ "links": {},
+ "version": 2
 }

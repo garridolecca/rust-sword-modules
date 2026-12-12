@@ -18,5 +18,9 @@
  "gz": true,
  "size": 93734,
  "path": "modules/harper-song-of-solomon",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Song of Solomon": "https://archive.org/details/songofsolomonwit00harpuoft"
+ },
+ "version": 2
 }

@@ -18,5 +18,9 @@
  "gz": true,
  "size": 270861,
  "path": "modules/humphreys-the-epistles-to-timothy-and-titus",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Epistles to Timothy and Titus": "https://archive.org/details/epistlestotimoth00humpuoft"
+ },
+ "version": 2
 }

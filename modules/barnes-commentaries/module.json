@@ -58,5 +58,9 @@
  "gz": true,
  "size": 9101386,
  "path": "modules/barnes-commentaries",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Exodus to Ruth": "https://archive.org/details/biblecommentarye00cook"
+ },
+ "version": 2
 }

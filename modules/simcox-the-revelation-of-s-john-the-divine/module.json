@@ -19,5 +19,9 @@
  "gz": true,
  "size": 193097,
  "path": "modules/simcox-the-revelation-of-s-john-the-divine",
- "type": "commentary"
+ "type": "commentary",
+ "links": {
+  "Revelation of S. John the Divine": "https://archive.org/details/revelationofsjoh00simcrich"
+ },
+ "version": 2
 }
