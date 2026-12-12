@@ -23,5 +23,10 @@
  "path": "modules/schaff-commentaries",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Nicene and Post-Nicene Fathers 1.6: Saint Augustin: Sermon on the Mount, Harmony of the Gospels, Homilies on the Gospels": "b3625",
+  "Nicene and Post-Nicene Fathers 1.7: St. Augustin: Homilies on the Gospel of John, Homilies on the First Epistle of John, Soliloquies": "b3626",
+  "Nicene and Post-Nicene Fathers 1.8: Saint Augustin: Expositions on the Book of Psalms": "b3627"
+ }
 }

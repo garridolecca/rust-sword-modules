@@ -25,5 +25,9 @@
   "Book of Joshua": "https://archive.org/details/bookofjoshua00macl",
   "Gospel according to St Mark": "https://archive.org/details/gospelaccordingt00macluoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Joshua": "b4136",
+  "Gospel according to St Mark": "b4318"
+ }
 }

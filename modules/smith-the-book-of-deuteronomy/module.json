@@ -22,5 +22,8 @@
  "links": {
   "Book of Deuteronomy": "https://archive.org/details/bookofdeuteronom0000sirg"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Deuteronomy": "b4131"
+ }
 }

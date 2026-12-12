@@ -22,5 +22,8 @@
  "links": {
   "Epistle of Paul to the Galatians": "https://archive.org/details/in.ernet.dli.2015.65445"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle of Paul to the Galatians": "b4260"
+ }
 }

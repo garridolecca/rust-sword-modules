@@ -128,5 +128,31 @@
   "Practical Works of the Rev. Richard Baxter: Volume XXII": "https://archive.org/details/practicalworksof01baxtuoft",
   "Practical Works of the Rev. Richard Baxter: Volume XXIII": "https://archive.org/details/practicalworksof01baxtuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Imputative Righteousnes Truly Stated, according to the Tenour of the Gospel": "b3373",
+  "Practical Works of the Rev. Richard Baxter: Volume I": "b4546",
+  "Practical Works of the Rev. Richard Baxter: Volume II": "b4547",
+  "Practical Works of the Rev. Richard Baxter: Volume III": "b4548",
+  "Practical Works of the Rev. Richard Baxter: Volume IV": "b4549",
+  "Practical Works of the Rev. Richard Baxter: Volume IX": "b4550",
+  "Practical Works of the Rev. Richard Baxter: Volume V": "b4551",
+  "Practical Works of the Rev. Richard Baxter: Volume VI": "b4552",
+  "Practical Works of the Rev. Richard Baxter: Volume VII": "b4553",
+  "Practical Works of the Rev. Richard Baxter: Volume VIII": "b4554",
+  "Practical Works of the Rev. Richard Baxter: Volume X": "b4555",
+  "Practical Works of the Rev. Richard Baxter: Volume XI": "b4556",
+  "Practical Works of the Rev. Richard Baxter: Volume XII": "b4557",
+  "Practical Works of the Rev. Richard Baxter: Volume XIII": "b4558",
+  "Practical Works of the Rev. Richard Baxter: Volume XIV": "b4559",
+  "Practical Works of the Rev. Richard Baxter: Volume XIX": "b4560",
+  "Practical Works of the Rev. Richard Baxter: Volume XV": "b4561",
+  "Practical Works of the Rev. Richard Baxter: Volume XVI": "b4562",
+  "Practical Works of the Rev. Richard Baxter: Volume XVII": "b4563",
+  "Practical Works of the Rev. Richard Baxter: Volume XVIII": "b4564",
+  "Practical Works of the Rev. Richard Baxter: Volume XX": "b4565",
+  "Practical Works of the Rev. Richard Baxter: Volume XXI": "b4566",
+  "Practical Works of the Rev. Richard Baxter: Volume XXII": "b4567",
+  "Practical Works of the Rev. Richard Baxter: Volume XXIII": "b4568"
+ }
 }

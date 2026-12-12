@@ -90,5 +90,20 @@
   "Sermons on the Passion of Christ": "https://archive.org/details/sermonsonpassion01luth",
   "Spiritual Songs of Martin Luther: From the German": "https://archive.org/details/cu31924021739754"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Selection of the Most Celebrated Sermons of Martin Luther": "b94",
+  "Hymns of the Reformation": "b3357",
+  "Luther Primer: A Little Book of Goodly Excerpts from the Writings of Martin Luther": "b3499",
+  "Luther’s Correspondence and Other Contemporary Letters, Volume II": "b3501",
+  "Luther’s Correspondence and other Contemporary Letters, Volume I": "b3502",
+  "Luther’s Letters to Women": "b3503",
+  "Martin Luther on the Bondage of the Will; To the Venerable Mister Erasmus of Rotterdam, 1525": "b3525",
+  "Martin Luther’s 95 Theses": "b3527",
+  "Sermons on the Most Interesting Doctrines of the Gospel": "b3956",
+  "Sermons on the Passion of Christ": "b3957",
+  "Hymns of Martin Luther: Set to Their Original Melodies with an English Version": "b4383",
+  "Spiritual Songs of Martin Luther: From the German": "b4671",
+  "Thirty-Four Sermons on the Most Interesting Doctrines of the Gospel": "b4825"
+ }
 }

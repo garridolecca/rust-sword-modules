@@ -37,5 +37,14 @@
   "Expository Thoughts on Mark": "https://archive.org/details/expositorythough00ryleiala",
   "Expository Thoughts on Matthew": "https://archive.org/details/expositorythough0000ryle"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Expository Thoughts on John, Vol. 1": "b3202",
+  "Expository Thoughts on John, Vol. 2": "b3203",
+  "Expository Thoughts on John, Vol. 3": "b3204",
+  "Expository Thoughts on Luke, Vol. 1": "b3205",
+  "Expository Thoughts on Luke, Vol. 2": "b3206",
+  "Expository Thoughts on Mark": "b3207",
+  "Expository Thoughts on Matthew": "b3208"
+ }
 }

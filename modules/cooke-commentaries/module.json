@@ -25,5 +25,9 @@
   "Book of Judges": "https://archive.org/details/bookofjudgesinre0000cook",
   "Book of Ruth": "https://archive.org/details/bwb_S0-DHX-333"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Judges": "b4137",
+  "Book of Ruth": "b4142"
+ }
 }

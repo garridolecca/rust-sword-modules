@@ -39,5 +39,17 @@
   "Treasury of David, Volume 5: Psalms 111–119": "https://archive.org/details/bwb_T5-AQK-365",
   "Treasury of David, Volume 6: Psalms 120–150": "https://archive.org/details/treasuryofdavid06spuruoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Pictures from Pilgrim’s Progress: A Commentary on Portions of John Bunyan’s Immortal Allegory": "b3771",
+  "Gospel of the Kingdom: A Book of Matthew": "b4325",
+  "Salt Cellars, Volume 1: Being a Collection of Proverbs, Together with Homily Notes Thereon": "b4650",
+  "Salt Cellars, Volume 2: Being a Collection of Proverbs, Together with Homily Notes Thereon": "b4651",
+  "Treasury of David, Volume 1: Psalms 1–26": "b4711",
+  "Treasury of David, Volume 2: Psalms 27–57": "b4712",
+  "Treasury of David, Volume 3: Psalms 58–87": "b4713",
+  "Treasury of David, Volume 4: Psalms 88–110": "b4714",
+  "Treasury of David, Volume 5: Psalms 111–119": "b4715",
+  "Treasury of David, Volume 6: Psalms 120–150": "b4716"
+ }
 }

@@ -22,5 +22,8 @@
  "links": {
   "General Epistles: James, Peter, and Judas": "https://archive.org/details/in.ernet.dli.2015.65521"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "General Epistles: James, Peter, and Judas": "b4313"
+ }
 }

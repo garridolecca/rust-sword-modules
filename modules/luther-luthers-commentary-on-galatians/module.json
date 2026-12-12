@@ -22,5 +22,8 @@
  "links": {
   "Luther’s Commentary on Galatians": "https://archive.org/details/bim_eighteenth-century_a-commentary-on-the-gala_luther-martin_1796"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Luther’s Commentary on Galatians": "b3500"
+ }
 }

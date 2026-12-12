@@ -92,5 +92,12 @@
   "Complete Works of Thomas Brooks, Volume 5": "https://archive.org/details/completeworksoft05broo",
   "Complete Works of Thomas Brooks, Volume 6": "https://archive.org/details/completeworksoft06broo"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Complete Works of Thomas Brooks, Volume 1": "b4191",
+  "Complete Works of Thomas Brooks, Volume 2": "b4192",
+  "Complete Works of Thomas Brooks, Volume 3": "b4193",
+  "Complete Works of Thomas Brooks, Volume 5": "b4194",
+  "Complete Works of Thomas Brooks, Volume 6": "b4195"
+ }
 }

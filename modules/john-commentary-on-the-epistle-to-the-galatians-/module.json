@@ -22,5 +22,8 @@
  "links": {
   "Epistle to the Galatians, and Homilies on the Epistle to the Ephesians": "https://archive.org/details/commentary00newmuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle to the Galatians, and Homilies on the Epistle to the Ephesians": "b636"
+ }
 }

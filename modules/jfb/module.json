@@ -44,5 +44,14 @@
   "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. V: Matthew–John": "https://archive.org/details/commentarycritic02jami",
   "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. VI: Acts–Revelation": "https://archive.org/details/commentarycritic02jami"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. I: Genesis–Deuteronomy": "b34",
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. II: Joshua–Esther": "b35",
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. III: Job–Isaiah": "b36",
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. IV: Jeremiah–Malachi": "b37",
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. V: Matthew–John": "b38",
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vol. VI: Acts–Revelation": "b39",
+  "Commentary, Critical, Experimental, and Practical, on the Old and New Testaments, Vols. I–VI: Bible Text": "b40"
+ }
 }

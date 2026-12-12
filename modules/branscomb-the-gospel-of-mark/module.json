@@ -22,5 +22,8 @@
  "links": {
   "Gospel of Mark": "https://archive.org/details/gospelofmark0002bran"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Gospel of Mark": "b4323"
+ }
 }

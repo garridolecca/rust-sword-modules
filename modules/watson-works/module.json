@@ -86,5 +86,13 @@
  "links": {
   "Divine Cordial; The Saint’s Spiritual Delight; The Holy Eucharist; and Other Treatises": "https://archive.org/details/bim_early-english-books-1641-1700_a-divine-cordial-_watson-thomas_1663"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Divine Cordial; The Saint’s Spiritual Delight; The Holy Eucharist; and Other Treatises": "b54",
+  "Discourses on Important and Interesting Subjects, Being the Select Works of the Rev. Thomas Watson, Vols. I & II": "b947",
+  "Puritan Gems; or, Wise and Holy Sayings of the Rev. Thomas Watson, A.M.": "b3833",
+  "Spiritual Life Delineated; With the Detection and Exposure of Some of the Popular Errors of the Day": "b4002",
+  "Bible and the Closet: or How We May Read the Scriptures with the Most Spiritual Profit; and Secret Prayer Successfully Managed": "b4086",
+  "Christian Soldier, or Heaven Taken by Storm": "b4163"
+ }
 }

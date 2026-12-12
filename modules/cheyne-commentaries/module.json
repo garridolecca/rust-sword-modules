@@ -22,5 +22,9 @@
  "path": "modules/cheyne-commentaries",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Hosea": "b3349",
+  "Micah": "b3562"
+ }
 }

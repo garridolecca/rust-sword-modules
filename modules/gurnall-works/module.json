@@ -72,5 +72,8 @@
  "path": "modules/gurnall-works",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Christian in Complete Armour": "b4164"
+ }
 }

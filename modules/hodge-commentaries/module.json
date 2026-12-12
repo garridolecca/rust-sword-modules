@@ -26,5 +26,10 @@
   "Epistle to the Ephesians": "https://archive.org/details/commentaryonepis75hodg",
   "Epistle to the Romans": "https://archive.org/details/commentaryon1873hodg"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle to the Ephesians": "b29",
+  "Epistle to the Romans": "b30",
+  "Questions on the Epistle to the Romans: Designed for Bible Classes and Sunday Schools": "b3855"
+ }
 }

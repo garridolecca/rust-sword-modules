@@ -30,5 +30,11 @@
   "Haggai and Zechariah": "https://archive.org/details/haggaizechariahw00pero",
   "Obadiah and Jonah": "https://archive.org/details/obadiahjonahwith00perouoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Haggai and Zechariah": "b3265",
+  "Malachi": "b3513",
+  "Obadiah and Jonah": "b3657",
+  "Proverbs": "b4631"
+ }
 }

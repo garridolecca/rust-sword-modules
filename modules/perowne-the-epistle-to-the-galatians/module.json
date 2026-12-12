@@ -22,5 +22,8 @@
  "links": {
   "Epistle to the Galatians": "https://archive.org/details/epistletogalati03perogoog"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle to the Galatians": "b4265"
+ }
 }

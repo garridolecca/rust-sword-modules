@@ -28,5 +28,9 @@
   "Minor Prophets, Volume 1": "https://archive.org/details/in.ernet.dli.2015.21375",
   "Minor Prophets, Volume 2": "https://archive.org/details/in.ernet.dli.2015.21375"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Minor Prophets, Volume 1": "b4488",
+  "Minor Prophets, Volume 2": "b4489"
+ }
 }

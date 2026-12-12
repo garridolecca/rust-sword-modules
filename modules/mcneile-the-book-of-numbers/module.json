@@ -22,5 +22,8 @@
  "links": {
   "Book of Numbers": "https://archive.org/details/bookofnumbers00mcne"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Numbers": "b4140"
+ }
 }

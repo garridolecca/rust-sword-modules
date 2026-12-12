@@ -72,5 +72,8 @@
  "links": {
   "Marrow of Modern Divinity": "https://archive.org/details/marrowofmoderndi00fish"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Marrow of Modern Divinity": "b4423"
+ }
 }

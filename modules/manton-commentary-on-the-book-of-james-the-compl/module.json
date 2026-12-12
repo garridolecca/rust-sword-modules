@@ -20,5 +20,8 @@
  "path": "modules/manton-commentary-on-the-book-of-james-the-compl",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of James": "b628"
+ }
 }

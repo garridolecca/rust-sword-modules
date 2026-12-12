@@ -23,5 +23,8 @@
  "links": {
   "Revelation of S. John the Divine": "https://archive.org/details/revelationofsjoh00simcrich"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Revelation of S. John the Divine": "b4640"
+ }
 }

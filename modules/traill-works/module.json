@@ -82,5 +82,11 @@
   "Works of Robert Traill, Volume 3": "https://archive.org/details/workslaterevere01traigoog",
   "Works of Robert Traill, Volume 4": "https://archive.org/details/workslaterevere01traigoog"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Works of Robert Traill, Volume 1": "b4776",
+  "Works of Robert Traill, Volume 2": "b4777",
+  "Works of Robert Traill, Volume 3": "b4778",
+  "Works of Robert Traill, Volume 4": "b4779"
+ }
 }

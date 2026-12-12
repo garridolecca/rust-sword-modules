@@ -22,5 +22,8 @@
  "links": {
   "Gospel of John": "https://archive.org/details/in.ernet.dli.2015.167482"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Gospel of John": "b4321"
+ }
 }

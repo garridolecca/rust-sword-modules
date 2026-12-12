@@ -29,5 +29,10 @@
   "Book of the Prophet Ezekiel": "https://archive.org/details/ezekiel00davi",
   "Books of Nahum, Habakkuk and Zephaniah": "https://archive.org/details/booksofnahumhaba00daviuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Job": "b4135",
+  "Book of the Prophet Ezekiel": "b4143",
+  "Books of Nahum, Habakkuk and Zephaniah": "b4150"
+ }
 }

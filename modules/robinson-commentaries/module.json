@@ -25,5 +25,9 @@
   "Epistle to the Hebrews": "https://archive.org/details/epistletohebrews0000robi",
   "Gospel of Matthew": "https://archive.org/details/gospelofmatthew00robi"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle to the Hebrews": "b4266",
+  "Gospel of Matthew": "b4324"
+ }
 }

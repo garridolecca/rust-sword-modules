@@ -24,5 +24,9 @@
   "Epistles of S. John": "https://archive.org/details/epistlessjohn00plumgoog",
   "Gospel according to St John": "https://archive.org/details/gospelaccordingtplum"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistles of S. John": "b4273",
+  "Gospel according to St John": "b4316"
+ }
 }

@@ -22,5 +22,8 @@
  "links": {
   "Epistle of Paul to the Romans": "https://archive.org/details/epistleofpaultor0000dodd"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle of Paul to the Romans": "b4262"
+ }
 }

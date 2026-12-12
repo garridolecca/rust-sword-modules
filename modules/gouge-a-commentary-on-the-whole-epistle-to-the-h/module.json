@@ -21,5 +21,9 @@
  "path": "modules/gouge-a-commentary-on-the-whole-epistle-to-the-h",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Whole Epistle to the Hebrews, Vol. 1": "b31",
+  "Whole Epistle to the Hebrews, Vol. 2": "b32"
+ }
 }

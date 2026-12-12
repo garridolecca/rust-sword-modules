@@ -20,5 +20,8 @@
  "path": "modules/gill-an-exposition-of-the-book-of-solomons-song-",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Exposition of the Book of Solomon’s Song; Commonly Called Canticles": "b246"
+ }
 }

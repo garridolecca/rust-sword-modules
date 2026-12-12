@@ -26,5 +26,10 @@
   "Morals on the Book of Job, Volume 2": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great",
   "Morals on the Book of Job, Volume 3": "https://archive.org/details/morals_on_the_book_of_job_1847-s_gregory_the_great"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Morals on the Book of Job, Volume 1": "b3571",
+  "Morals on the Book of Job, Volume 2": "b3572",
+  "Morals on the Book of Job, Volume 3": "b3573"
+ }
 }

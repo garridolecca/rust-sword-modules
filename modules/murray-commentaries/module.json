@@ -27,5 +27,10 @@
   "Let Us Draw Nigh!: The Way to a Life Abiding Continually in the Secret of God’s Presence: Meditations on Hebrews 10:19–25": "https://archive.org/details/letusdrawnigh0000andr",
   "Holiest of All: An Hebrews": "https://archive.org/details/TheHoliestOfAll"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Have Mercy upon Me: The Prayer of the Penitent in the Fifty-First Psalm Explained and Applied": "b3270",
+  "Let Us Draw Nigh!: The Way to a Life Abiding Continually in the Secret of God’s Presence: Meditations on Hebrews 10:19–25": "b3459",
+  "Holiest of All: An Hebrews": "b4369"
+ }
 }

@@ -72,5 +72,8 @@
  "links": {
   "Commentary of Dr. Zacharias Ursinus on the Heidelberg Catechism": "https://archive.org/details/commentaryofzach00ursiuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Commentary of Dr. Zacharias Ursinus on the Heidelberg Catechism": "b4180"
+ }
 }

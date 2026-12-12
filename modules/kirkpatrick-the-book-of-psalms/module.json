@@ -22,5 +22,8 @@
  "links": {
   "Book of Psalms": "https://archive.org/details/bookpsalms01kirkgoog"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Psalms": "b4141"
+ }
 }

@@ -112,5 +112,22 @@
   "Works of John Owen: Volume 8": "https://archive.org/details/worksofjohnowe08owen",
   "Works of John Owen: Volume 9": "https://archive.org/details/worksofjohnowe09owen"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Works of John Owen: Volume 1": "b4907",
+  "Works of John Owen: Volume 10": "b4908",
+  "Works of John Owen: Volume 11": "b4909",
+  "Works of John Owen: Volume 13": "b4910",
+  "Works of John Owen: Volume 14": "b4911",
+  "Works of John Owen: Volume 15": "b4912",
+  "Works of John Owen: Volume 17": "b4913",
+  "Works of John Owen: Volume 2": "b4914",
+  "Works of John Owen: Volume 3": "b4915",
+  "Works of John Owen: Volume 4": "b4916",
+  "Works of John Owen: Volume 5": "b4917",
+  "Works of John Owen: Volume 6": "b4918",
+  "Works of John Owen: Volume 7": "b4919",
+  "Works of John Owen: Volume 8": "b4920",
+  "Works of John Owen: Volume 9": "b4921"
+ }
 }

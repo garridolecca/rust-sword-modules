@@ -27,5 +27,10 @@
   "Gospel according to S. John, Volume 1": "https://archive.org/details/commentaryongosp01cyri",
   "Gospel according to S. John, Volume 2": "https://archive.org/details/commentaryongosp02cyri"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Commentary upon the Gospel according to S. Luke": "b33",
+  "Gospel according to S. John, Volume 1": "b642",
+  "Gospel according to S. John, Volume 2": "b643"
+ }
 }

@@ -24,5 +24,9 @@
   "Book of the Prophet Isaiah, Chapters I.–XXXIX.": "https://archive.org/details/bwb_C0-AUK-661",
   "Book of the Prophet Isaiah, Chapters XL.–LXVI.": "https://archive.org/details/in.ernet.dli.2015.53239"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of the Prophet Isaiah, Chapters I.–XXXIX.": "b4144",
+  "Book of the Prophet Isaiah, Chapters XL.–LXVI.": "b4145"
+ }
 }

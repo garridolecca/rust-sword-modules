@@ -107,5 +107,20 @@
   "Works of President Edwards, Volume VIII": "https://archive.org/details/worksofpresident04edwa",
   "Works of President Edwards, Volume X": "https://archive.org/details/worksofpresident04edwa"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Treatise concerning Religious Affections": "b102",
+  "Works of Jonathan Edwards, Volume 1": "b4764",
+  "Works of Jonathan Edwards, Volume 2": "b4765",
+  "Works of President Edwards, Volume I": "b4766",
+  "Works of President Edwards, Volume II": "b4767",
+  "Works of President Edwards, Volume III": "b4768",
+  "Works of President Edwards, Volume IV": "b4769",
+  "Works of President Edwards, Volume IX": "b4770",
+  "Works of President Edwards, Volume V": "b4771",
+  "Works of President Edwards, Volume VI": "b4772",
+  "Works of President Edwards, Volume VII": "b4773",
+  "Works of President Edwards, Volume VIII": "b4774",
+  "Works of President Edwards, Volume X": "b4775"
+ }
 }

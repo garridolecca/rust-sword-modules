@@ -22,5 +22,8 @@
  "links": {
   "Song of Solomon": "https://archive.org/details/songofsolomonwit00harpuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Song of Solomon": "b3976"
+ }
 }

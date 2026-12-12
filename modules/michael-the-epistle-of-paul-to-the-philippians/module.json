@@ -22,5 +22,8 @@
  "links": {
   "Epistle of Paul to the Philippians": "https://archive.org/details/epistleofpaultop00mich"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle of Paul to the Philippians": "b4261"
+ }
 }

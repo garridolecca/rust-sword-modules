@@ -30,5 +30,11 @@
   "Epistle to the Philippians": "https://archive.org/details/epistletophilipp00moul",
   "Epistles to the Colossians and to Philemon": "https://archive.org/details/epistlestocoloss00mouluoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle of Paul the Apostle to the Romans": "b4259",
+  "Epistle to the Ephesians": "b4264",
+  "Epistle to the Philippians": "b4267",
+  "Epistles to the Colossians and to Philemon": "b4275"
+ }
 }

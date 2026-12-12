@@ -62,5 +62,29 @@
  "links": {
   "Exodus to Ruth": "https://archive.org/details/biblecommentarye00cook"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Acts": "b182",
+  "Daniel, Volume 1": "b729",
+  "Daniel, Volume 2": "b730",
+  "Ephesians, Philippians & Colossians": "b983",
+  "Exodus to Ruth": "b3199",
+  "Hebrews": "b3274",
+  "I Samuel to Esther": "b3360",
+  "I Thessalonians to Philemon": "b3361",
+  "II Corinthians & Galatians": "b3362",
+  "Isaiah, Volume 1": "b3410",
+  "Isaiah, Volume 2": "b3411",
+  "James to Jude": "b3414",
+  "Job, Volume 1": "b3417",
+  "Job, Volume 2": "b3418",
+  "Luke & John": "b3496",
+  "Matthew & Mark": "b3528",
+  "Proverbs, Ecclesiastes, Song of Solomon, Jeremiah, Lamentations & Ezekiel": "b3818",
+  "Psalms, Volume 1": "b3821",
+  "Psalms, Volume 2": "b3822",
+  "Psalms, Volume 3": "b3823",
+  "Revelation": "b3889",
+  "Romans": "b3897"
+ }
 }

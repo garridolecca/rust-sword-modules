@@ -122,5 +122,28 @@
   "Complete Works of Thomas Manton, Volume 8": "https://archive.org/details/completeworksoft08mantuoft",
   "Complete Works of Thomas Manton, Volume 9": "https://archive.org/details/completeworksoft09mantuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Complete Works of Thomas Manton, Volume 1": "b4196",
+  "Complete Works of Thomas Manton, Volume 10": "b4197",
+  "Complete Works of Thomas Manton, Volume 11": "b4198",
+  "Complete Works of Thomas Manton, Volume 12": "b4199",
+  "Complete Works of Thomas Manton, Volume 13": "b4200",
+  "Complete Works of Thomas Manton, Volume 14": "b4201",
+  "Complete Works of Thomas Manton, Volume 15": "b4202",
+  "Complete Works of Thomas Manton, Volume 16": "b4203",
+  "Complete Works of Thomas Manton, Volume 17": "b4204",
+  "Complete Works of Thomas Manton, Volume 18": "b4205",
+  "Complete Works of Thomas Manton, Volume 19": "b4206",
+  "Complete Works of Thomas Manton, Volume 2": "b4207",
+  "Complete Works of Thomas Manton, Volume 20": "b4208",
+  "Complete Works of Thomas Manton, Volume 21": "b4209",
+  "Complete Works of Thomas Manton, Volume 22": "b4210",
+  "Complete Works of Thomas Manton, Volume 3": "b4211",
+  "Complete Works of Thomas Manton, Volume 5": "b4212",
+  "Complete Works of Thomas Manton, Volume 6": "b4213",
+  "Complete Works of Thomas Manton, Volume 7": "b4214",
+  "Complete Works of Thomas Manton, Volume 8": "b4215",
+  "Complete Works of Thomas Manton, Volume 9": "b4216"
+ }
 }

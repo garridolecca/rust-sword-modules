@@ -103,5 +103,19 @@
   "Works of Thomas Goodwin, Vol. XI": "https://archive.org/details/theworksofthomas01gooduoft",
   "Works of Thomas Goodwin, Vol. XII": "https://archive.org/details/theworksofthomas01gooduoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Works of Thomas Goodwin, Vol. I": "b4780",
+  "Works of Thomas Goodwin, Vol. II": "b4781",
+  "Works of Thomas Goodwin, Vol. III": "b4782",
+  "Works of Thomas Goodwin, Vol. IV": "b4783",
+  "Works of Thomas Goodwin, Vol. IX": "b4784",
+  "Works of Thomas Goodwin, Vol. V": "b4785",
+  "Works of Thomas Goodwin, Vol. VI": "b4786",
+  "Works of Thomas Goodwin, Vol. VII": "b4787",
+  "Works of Thomas Goodwin, Vol. VIII": "b4788",
+  "Works of Thomas Goodwin, Vol. X": "b4789",
+  "Works of Thomas Goodwin, Vol. XI": "b4790",
+  "Works of Thomas Goodwin, Vol. XII": "b4791"
+ }
 }

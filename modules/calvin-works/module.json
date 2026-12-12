@@ -95,5 +95,15 @@
   "Institutio Christianae Religionis": "https://archive.org/details/institutiochrist1559calv",
   "Institution of Christian Religion": "https://archive.org/details/institutionofchr1574calv"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Selection of the Most Celebrated Sermons of John Calvin": "b93",
+  "Calvin’s Aphorisms and Letter to Francis the First: In Defense of the Reformation": "b521",
+  "Calvin’s Calvinism: A Defence of the Secret Providence of God": "b522",
+  "Calvin’s Calvinism: A Treatise on the Eternal Predestination of God": "b523",
+  "Christ the End of the Law: Being the Preface to the Geneva Bible of 1550": "b556",
+  "Institutes of the Christian Religion": "b3384",
+  "Institutio Christianae Religionis": "b3385",
+  "Institution of Christian Religion": "b4389"
+ }
 }

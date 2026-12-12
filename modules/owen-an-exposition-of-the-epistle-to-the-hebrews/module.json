@@ -32,5 +32,13 @@
   "Hebrews, Volume 5": "https://archive.org/details/expositionofepis0005owen",
   "Hebrews, Volume 6": "https://archive.org/details/expositionofepis0000owen_i6i0"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Hebrews, Volume 1": "b247",
+  "Hebrews, Volume 2": "b248",
+  "Hebrews, Volume 3": "b249",
+  "Hebrews, Volume 4": "b250",
+  "Hebrews, Volume 5": "b251",
+  "Hebrews, Volume 6": "b252"
+ }
 }

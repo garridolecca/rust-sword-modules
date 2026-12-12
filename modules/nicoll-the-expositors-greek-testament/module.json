@@ -33,5 +33,12 @@
  "path": "modules/nicoll-the-expositors-greek-testament",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Expositor’s Greek Testament, Volume I : Commentary": "b4281",
+  "Expositor’s Greek Testament, Volume II : Commentary": "b4283",
+  "Expositor’s Greek Testament, Volume III : Commentary": "b4285",
+  "Expositor’s Greek Testament, Volume IV : Commentary": "b4287",
+  "Expositor’s Greek Testament, Volume V : Commentary": "b4289"
+ }
 }

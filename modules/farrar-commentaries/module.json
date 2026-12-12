@@ -25,5 +25,9 @@
   "Epistle of Paul the Apostle to the Hebrews": "https://archive.org/details/epistleofpaulapo00farr",
   "Gospel according to St Luke": "https://archive.org/details/gospelaccording14unkngoog"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistle of Paul the Apostle to the Hebrews": "b4258",
+  "Gospel according to St Luke": "b4317"
+ }
 }

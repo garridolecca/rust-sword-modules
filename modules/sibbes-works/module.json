@@ -90,5 +90,13 @@
   "Complete Works of Richard Sibbes, Volume 5": "https://archive.org/details/completeworksofr05sibb",
   "Complete Works of Richard Sibbes, Volume 6": "https://archive.org/details/completeworksofr06sibb"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Complete Works of Richard Sibbes, Volume 1": "b4185",
+  "Complete Works of Richard Sibbes, Volume 2": "b4186",
+  "Complete Works of Richard Sibbes, Volume 3": "b4187",
+  "Complete Works of Richard Sibbes, Volume 4": "b4188",
+  "Complete Works of Richard Sibbes, Volume 5": "b4189",
+  "Complete Works of Richard Sibbes, Volume 6": "b4190"
+ }
 }

@@ -20,5 +20,8 @@
  "path": "modules/bunyan-an-exposition-of-the-first-ten-chapters-o",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Exposition of the First Ten Chapters of Genesis": "b254"
+ }
 }

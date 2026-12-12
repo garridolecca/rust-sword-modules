@@ -26,5 +26,9 @@
   "Book of Esther": "https://archive.org/details/bookofestherwith00streuoft",
   "Book of the Prophet Jeremiah together with the Lamentations": "https://archive.org/details/bookofprophetjer00stre"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Esther": "b4132",
+  "Book of the Prophet Jeremiah together with the Lamentations": "b4146"
+ }
 }

@@ -20,5 +20,8 @@
  "path": "modules/murphy-commentaries",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Genesis": "b3240"
+ }
 }

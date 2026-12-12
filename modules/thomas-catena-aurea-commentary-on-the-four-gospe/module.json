@@ -29,5 +29,11 @@
   "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 3: St. Luke": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas",
   "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 4: St. John": "https://archive.org/details/The-catena-aurea-of-blessed-Thomas"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 1: St. Matthew": "b538",
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 2: St. Mark": "b539",
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 3: St. Luke": "b540",
+  "Catena Aurea: Four Gospels, Collected out of the Works of the Fathers, Volume 4: St. John": "b541"
+ }
 }

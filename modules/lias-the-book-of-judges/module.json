@@ -22,5 +22,8 @@
  "links": {
   "Book of Judges": "https://archive.org/details/bookofjudges0000lias"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Judges": "b4138"
+ }
 }

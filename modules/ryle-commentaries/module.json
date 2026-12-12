@@ -24,5 +24,9 @@
   "Book of Genesis": "https://archive.org/details/bookofgenesisinr1921ryle",
   "Books of Ezra and Nehemiah": "https://archive.org/details/booksofezranehem00ryleuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Genesis": "b4134",
+  "Books of Ezra and Nehemiah": "b4148"
+ }
 }

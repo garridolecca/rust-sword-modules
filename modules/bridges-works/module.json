@@ -26,5 +26,8 @@
  "path": "modules/bridges-works",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Christian Ministry, with an Inquiry into the Causes of Its Inefficiency, Vols. I & II": "b4160"
+ }
 }

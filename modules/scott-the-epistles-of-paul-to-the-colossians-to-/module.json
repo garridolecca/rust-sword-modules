@@ -22,5 +22,8 @@
  "links": {
   "Epistles of Paul to the Colossians, to Philemon and to the Ephesians": "https://archive.org/details/epistlesofpaulto0000scot"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Epistles of Paul to the Colossians, to Philemon and to the Ephesians": "b4272"
+ }
 }

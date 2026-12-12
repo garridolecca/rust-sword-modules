@@ -28,5 +28,10 @@
   "Book of Exodus": "https://archive.org/details/bookofexodusinre00driv",
   "Books of Joel and Amos": "https://archive.org/details/booksofjoelamos00driv"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Book of Daniel": "b4130",
+  "Book of Exodus": "b4133",
+  "Books of Joel and Amos": "b4149"
+ }
 }

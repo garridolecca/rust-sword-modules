@@ -96,5 +96,32 @@
   "Our Own Hymn Book: A Collection of Psalms and Hymns for Public, Social and Private Worship": "https://archive.org/details/ourownhymnbook0000chsp",
   "Soul Winner: How to Lead Sinners to the Saviour": "https://archive.org/details/soulwinner0000chsp"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Catechism, with Proofs": "b19",
+  "Good Start: A Book for Young Men and Women": "b57",
+  "Advice for Seekers": "b194",
+  "Around the Wicket Gate": "b356",
+  "Barbed Arrows from the Quiver of C. H. Spurgeon": "b386",
+  "Christ’s Incarnation: The Foundation of Christianity": "b561",
+  "Faith: What it is, and What it leads To": "b3213",
+  "Feathers for Arrows": "b3219",
+  "Flashes of Thought": "b3224",
+  "Flowers from a Puritan’s Garden": "b3226",
+  "George Fox: An Address Delivered to the Society of Friends": "b3246",
+  "Gleanings Among the Sheaves": "b3252",
+  "Memories of Stambourne": "b3546",
+  "Mr. Spurgeon’s Jubilee Services: A Memorial Volume": "b3576",
+  "Our Own Hymn Book: A Collection of Psalms and Hymns for Public, Social and Private Worship": "b3712",
+  "Clue of the Maze": "b4172",
+  "Mourner’s Comforter": "b4492",
+  "Pastor in Prayer": "b4529",
+  "Saint and His Savior: The Progress of the Soul in the Knowledge of Jesus": "b4647",
+  "Soul Winner: How to Lead Sinners to the Saviour": "b4668",
+  "We Endeavour: Helpful Words for Members of the Young People’s Society of Christian Endeavour": "b4883",
+  "Words of Counsel for Christian Workers": "b4898",
+  "Words of Warning for Daily Life": "b4899",
+  "Words of Wisdom for Daily Living": "b4900",
+  "“Come, Ye Children”: A Book for Parents and Teachers on the Christian Training of Children": "b4927"
+ }
 }

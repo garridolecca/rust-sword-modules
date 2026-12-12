@@ -27,5 +27,10 @@
  "path": "modules/lightfoot-commentaries",
  "type": "commentary",
  "links": {},
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Acts–1 Corinthians": "b183",
+  "Luke–John": "b3498",
+  "Matthew–Mark": "b3530"
+ }
 }

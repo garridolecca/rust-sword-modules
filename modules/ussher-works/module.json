@@ -82,5 +82,8 @@
  "links": {
   "Body of Divinity: Or, the Sum and Substance of Christian Religion": "https://archive.org/details/bim_early-english-books-1641-1700_a-body-of-divinity-_ussher-james_1648"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Body of Divinity: Or, the Sum and Substance of Christian Religion": "b13"
+ }
 }

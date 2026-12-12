@@ -26,5 +26,10 @@
   "General Epistle of St. James": "https://archive.org/details/generalepistleof00plum",
   "General Epistles of St Peter and St Jude": "https://archive.org/details/thegeneralepistl00plumuoft"
  },
- "version": 2
+ "version": 3,
+ "volumes": {
+  "Ecclesiastes; or, The Preacher": "b957",
+  "General Epistle of St. James": "b4311",
+  "General Epistles of St Peter and St Jude": "b4312"
+ }
 }
