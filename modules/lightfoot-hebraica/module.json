@@ -1,0 +1,24 @@
+{
+ "name": "John Lightfoot, Commentary from the Talmud and Hebraica",
+ "short": "Lightfoot",
+ "author": "John Lightfoot",
+ "kind": "verse",
+ "era": "Puritans",
+ "year": 1658,
+ "titles": [
+  "John Lightfoot, Commentary from the Talmud and Hebraica"
+ ],
+ "license": "Public domain",
+ "source": "CrossWire SWORD module Lightfoot (public domain)",
+ "abbr": "lightfoot-hebraica",
+ "books": [
+  40,
+  41,
+  42,
+  43
+ ],
+ "gz": true,
+ "size": 634044,
+ "path": "modules/lightfoot-hebraica",
+ "type": "commentary"
+}

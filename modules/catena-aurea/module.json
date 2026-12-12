@@ -1,0 +1,24 @@
+{
+ "name": "Catena Aurea: the Gospels from the Church Fathers (Thomas Aquinas)",
+ "short": "Catena Aurea",
+ "author": "Thomas Aquinas (compiler)",
+ "kind": "verse",
+ "era": "Church Fathers & Medieval",
+ "year": 1264,
+ "titles": [
+  "Catena Aurea: the Gospels from the Church Fathers (Thomas Aquinas)"
+ ],
+ "license": "Public domain",
+ "source": "CrossWire SWORD module Catena (public domain)",
+ "abbr": "catena-aurea",
+ "books": [
+  40,
+  41,
+  42,
+  43
+ ],
+ "gz": true,
+ "size": 1949439,
+ "path": "modules/catena-aurea",
+ "type": "commentary"
+}
