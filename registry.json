@@ -3605,7 +3605,7 @@
   },
   {
    "name": "Herbert Edward Ryle: Commentaries",
-   "short": "Ryle",
+   "short": "H. E. Ryle",
    "author": "Herbert Edward Ryle",
    "kind": "verse",
    "era": "19th century",
@@ -3629,7 +3629,7 @@
     "Book of Genesis": "https://archive.org/details/bookofgenesisinr1921ryle",
     "Books of Ezra and Nehemiah": "https://archive.org/details/booksofezranehem00ryleuoft"
    },
-   "version": 3,
+   "version": 4,
    "volumes": {
     "Book of Genesis": "b4134",
     "Books of Ezra and Nehemiah": "b4148"
