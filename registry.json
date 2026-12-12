@@ -167,7 +167,7 @@
     66
    ],
    "gz": true,
-   "size": 3815499,
+   "size": 3483416,
    "path": "modules/spurgeon-sermons",
    "type": "commentary"
   },
@@ -490,7 +490,7 @@
     66
    ],
    "gz": true,
-   "size": 939087,
+   "size": 936723,
    "path": "modules/ussher-works",
    "type": "commentary"
   },
@@ -631,7 +631,7 @@
     66
    ],
    "gz": true,
-   "size": 5626720,
+   "size": 5610157,
    "path": "modules/bunyan-works",
    "type": "commentary"
   },
@@ -722,7 +722,7 @@
     66
    ],
    "gz": true,
-   "size": 3219190,
+   "size": 3214986,
    "path": "modules/calvin-works",
    "type": "commentary"
   },
@@ -801,7 +801,7 @@
     66
    ],
    "gz": true,
-   "size": 926908,
+   "size": 914855,
    "path": "modules/howe-works",
    "type": "commentary"
   },
@@ -899,7 +899,7 @@
     66
    ],
    "gz": true,
-   "size": 6160965,
+   "size": 6067363,
    "path": "modules/owen-works",
    "type": "commentary"
   },
@@ -994,7 +994,7 @@
     66
    ],
    "gz": true,
-   "size": 3990233,
+   "size": 3986296,
    "path": "modules/edwards-works",
    "type": "commentary"
   },
@@ -1185,7 +1185,7 @@
     66
    ],
    "gz": true,
-   "size": 6469818,
+   "size": 6423126,
    "path": "modules/baxter-works",
    "type": "commentary"
   },
@@ -1270,7 +1270,7 @@
     66
    ],
    "gz": true,
-   "size": 2586745,
+   "size": 2584897,
    "path": "modules/sibbes-works",
    "type": "commentary"
   },
@@ -1443,7 +1443,7 @@
     66
    ],
    "gz": true,
-   "size": 8636910,
+   "size": 8634195,
    "path": "modules/boston-works",
    "type": "commentary"
   },
@@ -1725,7 +1725,7 @@
     66
    ],
    "gz": true,
-   "size": 15728936,
+   "size": 15717989,
    "path": "modules/manton-works",
    "type": "commentary"
   },
@@ -1811,7 +1811,7 @@
     66
    ],
    "gz": true,
-   "size": 1890778,
+   "size": 1886504,
    "path": "modules/watson-works",
    "type": "commentary"
   },
