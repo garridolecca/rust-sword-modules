@@ -5445,6 +5445,31 @@
    "size": 576054,
    "path": "modules/family-notes",
    "type": "commentary"
+  },
+  {
+   "name": "Felipe Scío de San Miguel: Notas a los Santos Evangelios (1790)",
+   "short": "Scío",
+   "author": "Felipe Scío de San Miguel",
+   "kind": "verse",
+   "era": "18th century",
+   "year": 1790,
+   "lang": "es",
+   "titles": [
+    "Notas a los Santos Evangelios"
+   ],
+   "license": "Public domain",
+   "source": "e-Sword module prepared by VE Multimedios (public domain text)",
+   "abbr": "scio-evangelios",
+   "books": [
+    40,
+    41,
+    42,
+    43
+   ],
+   "gz": true,
+   "size": 308928,
+   "path": "modules/scio-evangelios",
+   "type": "commentary"
   }
  ]
 }
