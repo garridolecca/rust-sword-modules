@@ -1,0 +1,25 @@
+{
+ "name": "J. C. Ryle: Meditaciones sobre los Evangelios",
+ "short": "Ryle (ES)",
+ "author": "J. C. Ryle",
+ "kind": "verse",
+ "era": "19th century",
+ "year": 1859,
+ "lang": "es",
+ "titles": [
+  "J. C. Ryle: Meditaciones sobre los Evangelios"
+ ],
+ "license": "Public domain (translation CC0)",
+ "source": "Machine translation (Qwen3-4B, local GPU) of the public-domain English text; Bible quotations after Reina-Valera 1909. Translation may contain errors.",
+ "abbr": "ryle-commentaries-2-es",
+ "books": [
+  40,
+  41,
+  42,
+  43
+ ],
+ "gz": true,
+ "size": 1419010,
+ "path": "modules/ryle-commentaries-2-es",
+ "type": "commentary"
+}
