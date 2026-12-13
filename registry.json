@@ -6203,6 +6203,79 @@
    "size": 16582549,
    "path": "modules/gill-exposition-es",
    "type": "commentary"
+  },
+  {
+   "name": "A. T. Robertson, Word Pictures in the New Testament",
+   "short": "Robertson",
+   "author": "A. T. Robertson",
+   "kind": "verse",
+   "era": "20th century",
+   "year": 1933,
+   "titles": [
+    "A. T. Robertson, Word Pictures in the New Testament"
+   ],
+   "license": "Public domain",
+   "source": "CrossWire SWORD module RWP (public domain)",
+   "abbr": "robertson-word-pictures",
+   "books": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "gz": true,
+   "size": 2334945,
+   "path": "modules/robertson-word-pictures",
+   "type": "commentary"
+  },
+  {
+   "name": "J. W. McGarvey & P. Y. Pendleton, The Fourfold Gospel and Commentary on Acts",
+   "short": "Fourfold Gospel",
+   "author": "J. W. McGarvey & P. Y. Pendleton",
+   "kind": "verse",
+   "era": "20th century",
+   "year": 1914,
+   "titles": [
+    "J. W. McGarvey & P. Y. Pendleton, The Fourfold Gospel and Commentary on Acts"
+   ],
+   "license": "Public domain",
+   "source": "CrossWire SWORD module TFG (public domain)",
+   "abbr": "fourfold-gospel",
+   "books": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    46
+   ],
+   "gz": true,
+   "size": 1007540,
+   "path": "modules/fourfold-gospel",
+   "type": "commentary"
   }
  ]
 }

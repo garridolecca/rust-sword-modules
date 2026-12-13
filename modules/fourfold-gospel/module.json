@@ -1,0 +1,26 @@
+{
+ "name": "J. W. McGarvey & P. Y. Pendleton, The Fourfold Gospel and Commentary on Acts",
+ "short": "Fourfold Gospel",
+ "author": "J. W. McGarvey & P. Y. Pendleton",
+ "kind": "verse",
+ "era": "20th century",
+ "year": 1914,
+ "titles": [
+  "J. W. McGarvey & P. Y. Pendleton, The Fourfold Gospel and Commentary on Acts"
+ ],
+ "license": "Public domain",
+ "source": "CrossWire SWORD module TFG (public domain)",
+ "abbr": "fourfold-gospel",
+ "books": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  46
+ ],
+ "gz": true,
+ "size": 1007540,
+ "path": "modules/fourfold-gospel",
+ "type": "commentary"
+}
