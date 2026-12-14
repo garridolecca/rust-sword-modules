@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 1797231871,
  "docs": [
   {
    "id": "josephus-antiquities",
@@ -72,6 +72,78 @@
    "units": 17,
    "source": "Internet Archive (scan of the 1895 edition; may contain OCR errors)",
    "lang": "en"
+  },
+  {
+   "id": "edersheim-life",
+   "title": "The Life and Times of Jesus the Messiah",
+   "author": "Alfred Edersheim",
+   "year": 1883,
+   "units": 98,
+   "source": "Christian Classics Ethereal Library",
+   "lang": "en"
+  },
+  {
+   "id": "augustine-confessions",
+   "title": "The Confessions of St. Augustine",
+   "author": "Augustine of Hippo (tr. E. B. Pusey)",
+   "year": 398,
+   "units": 13,
+   "source": "Project Gutenberg #3296",
+   "lang": "en"
+  },
+  {
+   "id": "augustine-city-1",
+   "title": "The City of God, Volume I (Books I–XIII)",
+   "author": "Augustine of Hippo (tr. Marcus Dods)",
+   "year": 426,
+   "units": 13,
+   "source": "Project Gutenberg #45304",
+   "lang": "en"
+  },
+  {
+   "id": "augustine-city-2",
+   "title": "The City of God, Volume II (Books XIV–XXII)",
+   "author": "Augustine of Hippo (tr. Marcus Dods)",
+   "year": 426,
+   "units": 9,
+   "source": "Project Gutenberg #45305",
+   "lang": "en"
+  },
+  {
+   "id": "kempis-imitation",
+   "title": "The Imitation of Christ",
+   "author": "Thomas à Kempis (tr. William Benham)",
+   "year": 1441,
+   "units": 114,
+   "source": "Project Gutenberg #1653",
+   "lang": "en"
+  },
+  {
+   "id": "lawrence-presence",
+   "title": "The Practice of the Presence of God",
+   "author": "Brother Lawrence",
+   "year": 1692,
+   "units": 20,
+   "source": "Project Gutenberg #13871 (Revell edition, 1895)",
+   "lang": "en"
+  },
+  {
+   "id": "edersheim-sketches-es",
+   "title": "Bosquejos de la vida social judía en los días de Cristo",
+   "author": "Alfred Edersheim",
+   "year": 1876,
+   "units": 18,
+   "source": "Traducción automática (Qwen3-4B, GPU local) del texto inglés de dominio público; puede contener errores.",
+   "lang": "es"
+  },
+  {
+   "id": "edersheim-temple-es",
+   "title": "El templo: su ministerio y sus servicios en tiempos de Cristo",
+   "author": "Alfred Edersheim",
+   "year": 1874,
+   "units": 19,
+   "source": "Traducción automática (Qwen3-4B, GPU local) del texto inglés de dominio público; puede contener errores.",
+   "lang": "es"
   }
  ],
  "books": [
@@ -82,6 +154,7 @@
   5,
   6,
   7,
+  8,
   9,
   10,
   11,
@@ -107,7 +180,10 @@
   31,
   32,
   33,
+  34,
+  35,
   36,
+  37,
   38,
   39,
   40,

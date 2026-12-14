@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 1797230432,
  "files": [
   "lx-G0.json.gz",
   "lx-G1.json.gz",
@@ -85,5 +85,11 @@
    "name": "Brown-Driver-Briggs Hebrew Lexicon (1906)",
    "license": "Public domain text; digitization © Open Scriptures Hebrew Bible Project, CC BY 4.0"
   }
+ },
+ "es": {
+  "file": "strongs-es.json.gz",
+  "entries": 14197,
+  "name": "Diccionario Strong en español",
+  "license": "Traducción automática (Qwen3-4B, GPU local) del diccionario de Strong (1890, dominio público); puede contener errores."
  }
 }
