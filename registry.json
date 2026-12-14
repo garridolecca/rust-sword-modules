@@ -5848,9 +5848,10 @@
     66
    ],
    "gz": true,
-   "size": 1480470,
+   "size": 1493960,
    "path": "modules/mhcc-es",
-   "type": "commentary"
+   "type": "commentary",
+   "version": 2
   },
   {
    "name": "J. C. Ryle: Meditaciones sobre los Evangelios",
@@ -5873,9 +5874,10 @@
     43
    ],
    "gz": true,
-   "size": 1419010,
+   "size": 1441455,
    "path": "modules/ryle-commentaries-2-es",
-   "type": "commentary"
+   "type": "commentary",
+   "version": 2
   },
   {
    "name": "Notas de la Biblia de Ginebra (1599)",
@@ -5957,9 +5959,10 @@
     66
    ],
    "gz": true,
-   "size": 1734808,
+   "size": 1754146,
    "path": "modules/geneva-notes-es",
-   "type": "commentary"
+   "type": "commentary",
+   "version": 2
   },
   {
    "name": "Jamieson, Fausset y Brown: Comentario de toda la Biblia",
@@ -6044,9 +6047,10 @@
     66
    ],
    "gz": true,
-   "size": 4410446,
+   "size": 4658139,
    "path": "modules/jfb-es",
-   "type": "commentary"
+   "type": "commentary",
+   "version": 2
   },
   {
    "name": "Juan Calvino: Comentarios",
@@ -6113,9 +6117,10 @@
     65
    ],
    "gz": true,
-   "size": 11968465,
+   "size": 12084785,
    "path": "modules/calvin-es",
-   "type": "commentary"
+   "type": "commentary",
+   "version": 2
   },
   {
    "name": "John Gill: Exposición de toda la Biblia",
@@ -6200,9 +6205,10 @@
     66
    ],
    "gz": true,
-   "size": 16582549,
+   "size": 16932369,
    "path": "modules/gill-exposition-es",
-   "type": "commentary"
+   "type": "commentary",
+   "version": 2
   },
   {
    "name": "A. T. Robertson, Word Pictures in the New Testament",
