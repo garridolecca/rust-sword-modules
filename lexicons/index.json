@@ -1,5 +1,5 @@
 {
- "v": 1797230432,
+ "v": 1797741509,
  "files": [
   "lx-G0.json.gz",
   "lx-G1.json.gz",
@@ -91,5 +91,14 @@
   "entries": 14197,
   "name": "Diccionario Strong en español",
   "license": "Traducción automática (Qwen3-4B, GPU local) del diccionario de Strong (1890, dominio público); puede contener errores."
+ },
+ "hymns_es": {
+  "file": "hymns-es.json.gz",
+  "key": "collection|title|meter|argument",
+  "note": "Traducción automática del sentido (no para cantar); Watts y los Himnos de Olney, dominio público."
+ },
+ "devotional_es": {
+  "file": "devotional-es.json.gz",
+  "note": "C. H. Spurgeon, Mañana y tarde (1865), traducción automática; versículos de la Reina-Valera 1909."
  }
 }
