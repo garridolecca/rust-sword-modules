@@ -1,5 +1,5 @@
 {
- "v": 1797231871,
+ "v": 1798813892,
  "docs": [
   {
    "id": "josephus-antiquities",
@@ -125,6 +125,15 @@
    "year": 1692,
    "units": 20,
    "source": "Project Gutenberg #13871 (Revell edition, 1895)",
+   "lang": "en"
+  },
+  {
+   "id": "tyng-law-gospel",
+   "title": "Lectures on the Law and the Gospel",
+   "author": "Stephen H. Tyng",
+   "year": 1844,
+   "units": 24,
+   "source": "Internet Archive, lecturesonlawgos00tyng_0 (3rd ed., Philadelphia: Stavely and M’Calla, 1844; corrected transcription)",
    "lang": "en"
   },
   {
